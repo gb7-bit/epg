@@ -3,9 +3,6 @@
   <channel site="mediasetinfinity.mediaset.it" site_id="LB" lang="it" xmltv_id="20.it@SD">20 Mediaset</channel>
   <channel site="guida.tv" site_id="55717668/7-gold" lang="it" xmltv_id="7Gold.it@SD">7 Gold</channel>
   <channel site="tvprofil.com" site_id="ba/tvprogram#arena-sport-1-ba" lang="hr" xmltv_id="ArenaSport1.ba@SD">Arena Sport 1 BiH</channel>
-  <channel site="tv-programme.telecablesat.fr" site_id="1290" lang="fr" xmltv_id="beINSports1.qa@France">beIN SPORTS 1</channel>
-  <channel site="tv-programme.telecablesat.fr" site_id="1304" lang="fr" xmltv_id="beINSports2.qa@France">beIN SPORTS 2</channel>
-  <channel site="tv-programme.telecablesat.fr" site_id="1335" lang="fr" xmltv_id="beINSports3.qa@France">beIN SPORTS 3</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="KB" lang="it" xmltv_id="Boing.it@SD">Boing</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="C5" lang="it" xmltv_id="Canale5.it@SD">Canale 5</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="LA" lang="it" xmltv_id="Cartoonito.it@SD">Cartoonito</channel>
@@ -37,7 +34,7 @@
   <channel site="movistarplus.es" site_id="MLIGS2" lang="es" xmltv_id="LaLigaHypermotion2.es@SD">LALIGA TV HYPERMOTION 2</channel>
   <channel site="movistarplus.es" site_id="MLIGS3" lang="es" xmltv_id="LaLigaHypermotion3.es@SD">LALIGA TV HYPERMOTION 3</channel>
   <channel site="telenet.tv" site_id="launehd" lang="fr" xmltv_id="LaUne.be@SD">La Une HD</channel>
-  <channel site="tv-programme.telecablesat.fr" site_id="1401" lang="fr" xmltv_id="LEquipe.fr@SD">L&amp;amp;apos;Equipe</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1401" lang="fr" xmltv_id="LEquipe.fr@SD">L&amp;amp;amp;apos;Equipe</channel>
   <channel site="mon-programme-tv.be" site_id="13/programme-television-m6" lang="fr" xmltv_id="M6.fr@HD">M6</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="KQ" lang="it" xmltv_id="MediasetExtra.it@SD">Mediaset Extra</channel>
   <channel site="mujtvprogram.cz" site_id="17" lang="cs" xmltv_id="NovaSport1.cz@SD">Nova Sport 1</channel>
