@@ -33,7 +33,7 @@
   <channel site="france.tv" site_id="france-2" lang="fr" xmltv_id="France2.fr">France 2</channel>
   <channel site="france.tv" site_id="france-3" lang="fr" xmltv_id="France3.fr">France 3</channel>
   <channel site="tivu.tv" site_id="259" lang="it" xmltv_id="">Giallo HD</channel>
-  <channel site="tivu.tv" site_id="287" lang="it" xmltv_id="">HGTV ITALY HD</channel>
+  <channel site="tivu.tv" site_id="287" lang="it" xmltv_id="HGTV.it@SD">HGTV ITALY HD</channel>
   <channel site="guida.tv" site_id="73788469/inter-tv" lang="it" xmltv_id="InterTV.it@SD">Inter TV</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="KI" lang="it" xmltv_id="Iris.it@SD">Iris</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="I1" lang="it" xmltv_id="Italia1.it@SD">Italia 1</channel>
@@ -43,10 +43,11 @@
   <channel site="mediasetinfinity.mediaset.it" site_id="KA" lang="it" xmltv_id="La5.it@SD">La5</channel>
   <channel site="guida.tv" site_id="766555/la-7" lang="it" xmltv_id="LA7.it@SD">LA 7</channel>
   <channel site="tivu.tv" site_id="17" lang="it" xmltv_id="La7Cinema.it@HD">LA7CINEMA</channel>
+  <channel site="movistarplus.es" site_id="MLIGS" lang="es" xmltv_id="LaLigaHypermotion.es@SD">LALIGA TV HYPERMOTION</channel>
   <channel site="movistarplus.es" site_id="MLIGS2" lang="es" xmltv_id="LaLigaHypermotion2.es@SD">LALIGA TV HYPERMOTION 2</channel>
   <channel site="movistarplus.es" site_id="MLIGS3" lang="es" xmltv_id="LaLigaHypermotion3.es@SD">LALIGA TV HYPERMOTION 3</channel>
   <channel site="telenet.tv" site_id="launehd" lang="fr" xmltv_id="LaUne.be@SD">La Une HD</channel>
-  <channel site="tv-programme.telecablesat.fr" site_id="1401" lang="fr" xmltv_id="LEquipe.fr@SD">L&amp;apos;Equipe</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1401" lang="fr" xmltv_id="LEquipe.fr@SD">L&amp;amp;apos;Equipe</channel>
   <channel site="mon-programme-tv.be" site_id="13/programme-television-m6" lang="fr" xmltv_id="M6.fr@HD">M6</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="KQ" lang="it" xmltv_id="MediasetExtra.it@SD">Mediaset Extra</channel>
   <channel site="mujtvprogram.cz" site_id="17" lang="cs" xmltv_id="NovaSport1.cz@SD">Nova Sport 1</channel>
@@ -109,12 +110,15 @@
   <channel site="sky.com" site_id="DE#287" lang="de" xmltv_id="SkySportBundesliga3.de@HD">Sky Sport Bundesliga 3 HD</channel>
   <channel site="sky.com" site_id="DE#297" lang="de" xmltv_id="SkySportBundesliga4.de@HD">Sky Sport Bundesliga 4 HD</channel>
   <channel site="guidatv.sky.it" site_id="DTH#9113" lang="it" xmltv_id="SkySportCalcio.it@SD">Sky Sport Calcio</channel>
+  <channel site="sky.com" site_id="DE#17" lang="de" xmltv_id="SkySportF1.de@HD">Sky Sport F1 HD</channel>
   <channel site="guidatv.sky.it" site_id="DTH#9096" lang="it" xmltv_id="SkySportF1.it@SD">Sky Sport F1</channel>
   <channel site="guidatv.sky.it" site_id="DTH#9103" lang="it" xmltv_id="SkySportMax.it@SD">Sky Sport Max</channel>
+  <channel site="sky.com" site_id="DE#141" lang="de" xmltv_id="SkySportMix.de@HD">Sky Sport Mix HD</channel>
   <channel site="guidatv.sky.it" site_id="DTH#11909" lang="it" xmltv_id="SkySportMix.it@SD">Sky Sport Mix</channel>
   <channel site="guidatv.sky.it" site_id="DTH#9102" lang="it" xmltv_id="SkySportMotoGP.it@SD">Sky Sport MotoGP</channel>
   <channel site="sky.com" site_id="DE#145" lang="de" xmltv_id="SkySportPremierLeague.de@HD">Sky Sport Premier League HD</channel>
   <channel site="guidatv.sky.it" site_id="DTH#11237" lang="it" xmltv_id="SkySportTennis.it@SD">Sky Sport Tennis</channel>
+  <channel site="sky.com" site_id="DE#129" lang="de" xmltv_id="SkySportTopEvent.de@HD">Sky Sport Top Event HD</channel>
   <channel site="guidatv.sky.it" site_id="DTH#11346" lang="it" xmltv_id="SkySportUno.it@SD">Sky Sport Uno</channel>
   <channel site="guida.tv" site_id="83495456/sky-tg24" lang="it" xmltv_id="SkyTG24.it@SD">Sky TG24</channel>
   <channel site="mujtvprogram.cz" site_id="61" lang="cs" xmltv_id="Sport1.cz@SD">Sport 1</channel>
