@@ -141,10 +141,12 @@ function buildChannelIndex(channels) {
   };
 
   for (const channel of channels) {
-    if (!channel || typeof channel.id !== 'string' || channel.closed || channel.is_nsfw) continue;
+    if (!channel || typeof channel.id !== 'string' || channel.is_nsfw) continue;
     const name = channel.name || channel.id;
     const country = channel.id.includes('.') ? channel.id.split('.').pop().toLowerCase() : '';
-    const candidate = { id: channel.id, name, country };
+    // "closed" resta in indice con priorità bassa: molti canali segnati chiusi
+    // da iptv-org sono ancora in onda (es. Rai Scuola).
+    const candidate = { id: channel.id, name, country, closed: Boolean(channel.closed) };
     add(normalizeChannelName(name), candidate);
     for (const alt of Array.isArray(channel.alt_names) ? channel.alt_names : []) {
       add(normalizeChannelName(alt), candidate);
@@ -153,25 +155,95 @@ function buildChannelIndex(channels) {
   return index;
 }
 
-function matchChannelId(index, name) {
-  const key = normalizeChannelName(name);
-  const candidates = key ? index.get(key) : null;
-  if (!candidates || candidates.length === 0) return null;
+/** Parole finali che indicano il paese/feed: "Sky Sport F1 DE", "HGTV ITALY". */
+const COUNTRY_WORDS = {
+  germany: 'de',
+  germania: 'de',
+  austria: 'at',
+  italy: 'it',
+  italia: 'it',
+  england: 'uk',
+  uk: 'uk',
+  usa: 'us',
+  america: 'us',
+  france: 'fr',
+  francia: 'fr',
+  spain: 'es',
+  spagna: 'es',
+  poland: 'pl',
+  polonia: 'pl',
+  portugal: 'pt',
+  brasile: 'br',
+  brazil: 'br',
+  mexico: 'mx',
+  argentina: 'ar',
+  switzerland: 'ch',
+  svizzera: 'ch',
+  netherlands: 'nl',
+  olanda: 'nl',
+};
 
-  const raw = String(name).trim().toLowerCase();
+function splitCountrySuffix(raw) {
+  const words = String(raw).trim().split(/\s+/);
+  if (words.length < 2) return null;
+  const last = words[words.length - 1].toLowerCase().replace(/[^a-z]/g, '');
+  const country = COUNTRY_WORDS[last] || (/^[a-z]{2}$/.test(last) ? last : null);
+  if (!country) return null;
+  const key = normalizeChannelName(words.slice(0, -1).join(' '));
+  return key ? { key, country } : null;
+}
+
+function pickBest(candidates, rawName) {
+  const raw = String(rawName).trim().toLowerCase();
   let best = null;
   let bestScore = Infinity;
   for (const candidate of candidates) {
     const score =
       (candidate.name.toLowerCase() === raw ? 0 : 2) +
       (candidate.country === preferredCountry ? 0 : 1) +
+      (candidate.closed ? 1.5 : 0) +
       Math.min(candidate.name.length, 80) / 1000;
     if (score < bestScore) {
       best = candidate;
       bestScore = score;
     }
   }
-  return best ? best.id : null;
+  return best;
+}
+
+function matchChannelId(index, name) {
+  const key = normalizeChannelName(name);
+  const candidates = key ? index.get(key) : null;
+  if (candidates && candidates.length > 0) {
+    const best = pickBest(candidates, name);
+    if (best) return best.id;
+  }
+
+  // Il suffisso di paese si usa solo se quel paese esiste davvero in iptv-org,
+  // altrimenti meglio nessuna guida che la guida del canale sbagliato.
+  const suffix = splitCountrySuffix(name);
+  if (suffix) {
+    const inCountry = (index.get(suffix.key) || []).filter((entry) => entry.country === suffix.country);
+    const best = pickBest(inCountry, name);
+    if (best) return best.id;
+  }
+
+  return null;
+}
+
+/** Mappature manuali (nome playlist → id iptv-org). Un valore vuoto = ignora. */
+async function loadAliases() {
+  try {
+    const raw = JSON.parse(await readFile(new URL('./aliases.json', import.meta.url), 'utf8'));
+    const map = new Map();
+    for (const [name, id] of Object.entries(raw)) {
+      if (typeof name !== 'string' || !name.trim() || typeof id !== 'string') continue;
+      map.set(name.trim().toLowerCase(), id.trim());
+    }
+    return map;
+  } catch {
+    return new Map();
+  }
 }
 
 function buildGuideIndex(guides) {
@@ -283,10 +355,21 @@ async function main() {
   const channelIndex = buildChannelIndex(channels);
   const guideIndex = buildGuideIndex(guides);
 
+  const aliases = await loadAliases();
   const matched = new Map(); // channel id → { quality, name }
   const unmatched = [];
+  let aliasHits = 0;
 
   for (const name of names) {
+    const aliasId = aliases.get(name.toLowerCase());
+    if (aliasId !== undefined) {
+      if (aliasId) {
+        matched.set(aliasId, { quality: qualityHint(name), name });
+        aliasHits += 1;
+      }
+      continue; // alias vuoto: canale ignorato di proposito
+    }
+
     const id = matchChannelId(channelIndex, name);
     if (!id) {
       unmatched.push(name);
@@ -299,6 +382,7 @@ async function main() {
     }
   }
 
+  if (aliasHits > 0) logger.log(`- Risolti da aliases.json: **${aliasHits}**`);
   logger.log(`- Riconosciuti nel database iptv-org: **${matched.size}**`);
   logger.log(`- Non riconosciuti: **${unmatched.length}**`);
   if (unmatched.length > 0) {
@@ -401,3 +485,4 @@ main().catch((err) => {
   console.error(`\n[generate-channels] ${err.message}\n`);
   process.exit(1);
 });
+      
