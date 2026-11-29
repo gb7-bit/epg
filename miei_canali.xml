@@ -11,13 +11,6 @@
   <channel site="mediasetinfinity.mediaset.it" site_id="LA" lang="it" xmltv_id="Cartoonito.it@SD">Cartoonito</channel>
   <channel site="tivu.tv" site_id="280" lang="it" xmltv_id="">Cielo HD</channel>
   <channel site="tivu.tv" site_id="273" lang="it" xmltv_id="Cine34.it@SD">CIne 34 HD</channel>
-  <channel site="vodafone.pt" site_id="2785" lang="pt" xmltv_id="CubavisionInternacional.cu@SD">Cubavisión</channel>
-  <channel site="vodafone.pt" site_id="3885" lang="pt" xmltv_id="DAZN1.uk@Portugal">DAZN 1 PT</channel>
-  <channel site="vodafone.pt" site_id="3886" lang="pt" xmltv_id="DAZN2.uk@Portugal">DAZN 2 PT</channel>
-  <channel site="vodafone.pt" site_id="3887" lang="pt" xmltv_id="DAZN3.uk@Portugal">DAZN 3 PT</channel>
-  <channel site="vodafone.pt" site_id="3888" lang="pt" xmltv_id="DAZN4.uk@Portugal">DAZN 4 PT</channel>
-  <channel site="vodafone.pt" site_id="3889" lang="pt" xmltv_id="DAZN5.uk@Portugal">DAZN 5 PT</channel>
-  <channel site="vodafone.pt" site_id="3890" lang="pt" xmltv_id="DAZN6.uk@Portugal">DAZN 6 PT</channel>
   <channel site="tivu.tv" site_id="262" lang="it" xmltv_id="">Discovery Turbo</channel>
   <channel site="tivu.tv" site_id="32" lang="it" xmltv_id="DMAX.it@SD">DMAX HD</channel>
   <channel site="guida.tv" site_id="68797878/donna-tv" lang="it" xmltv_id="DonnaTV.it@SD">Donna TV</channel>
@@ -29,9 +22,6 @@
   <channel site="sky.com" site_id="IT#150" lang="it" xmltv_id="Eurosport2.fr@Italy">Eurosport 2</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="FU" lang="it" xmltv_id="Focus.it@SD">Focus</channel>
   <channel site="tivu.tv" site_id="263" lang="it" xmltv_id="">Food Network HD</channel>
-  <channel site="france.tv" site_id="sport" lang="fr" xmltv_id="">France Télévisions Sport</channel>
-  <channel site="france.tv" site_id="france-2" lang="fr" xmltv_id="France2.fr">France 2</channel>
-  <channel site="france.tv" site_id="france-3" lang="fr" xmltv_id="France3.fr">France 3</channel>
   <channel site="tivu.tv" site_id="259" lang="it" xmltv_id="">Giallo HD</channel>
   <channel site="tivu.tv" site_id="287" lang="it" xmltv_id="HGTV.it@SD">HGTV ITALY HD</channel>
   <channel site="guida.tv" site_id="73788469/inter-tv" lang="it" xmltv_id="InterTV.it@SD">Inter TV</channel>
@@ -43,7 +33,7 @@
   <channel site="mediasetinfinity.mediaset.it" site_id="KA" lang="it" xmltv_id="La5.it@SD">La5</channel>
   <channel site="guida.tv" site_id="766555/la-7" lang="it" xmltv_id="LA7.it@SD">LA 7</channel>
   <channel site="tivu.tv" site_id="17" lang="it" xmltv_id="La7Cinema.it@HD">LA7CINEMA</channel>
-  <channel site="movistarplus.es" site_id="MLIGS" lang="es" xmltv_id="LaLigaHypermotion.es@SD">LALIGA TV HYPERMOTION</channel>
+  <channel site="movistarplus.es" site_id="MLIGS" lang="es" xmltv_id="LaLigaHypermotion.es@SD">LALIGA TV HYPERMOTION 1</channel>
   <channel site="movistarplus.es" site_id="MLIGS2" lang="es" xmltv_id="LaLigaHypermotion2.es@SD">LALIGA TV HYPERMOTION 2</channel>
   <channel site="movistarplus.es" site_id="MLIGS3" lang="es" xmltv_id="LaLigaHypermotion3.es@SD">LALIGA TV HYPERMOTION 3</channel>
   <channel site="telenet.tv" site_id="launehd" lang="fr" xmltv_id="LaUne.be@SD">La Une HD</channel>
