@@ -131,13 +131,63 @@ async function collectChannelNames() {
 
 // ─── Matching iptv-org ──────────────────────────────────────────────────────
 
+/** Parole che non identificano il canale: si possono togliere dal nome. */
+const GENERIC_WORDS = new Set([
+  'tv',
+  'channel',
+  'canale',
+  'network',
+  'live',
+  'diretta',
+  'television',
+  'stream',
+  'streaming',
+  'hd',
+  'sd',
+  'fhd',
+  'uhd',
+  '4k',
+  '8k',
+  'h265',
+  'hevc',
+  'hdr',
+  '1080p',
+  '720p',
+  '540p',
+  'the',
+]);
+
+function nameTokens(raw) {
+  return String(raw || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/@[a-z0-9]+$/i, '')
+    .replace(/\[[^\]]*\]|\([^)]*\)/g, ' ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((token) => (token === 'sports' ? 'sport' : token));
+}
+
+/** "Cielo TV" → "cielo", "RTL 102.5" → "rtl1025": stesso canale, altro nome. */
+function genericlessKey(raw) {
+  const key = nameTokens(raw)
+    .filter((token) => !GENERIC_WORDS.has(token))
+    .join('');
+  return key.length >= 3 && !/^\d+$/.test(key) ? key : '';
+}
+
 function buildChannelIndex(channels) {
-  const index = new Map();
-  const add = (key, candidate) => {
+  const byKey = new Map();
+  const byToken = new Map();
+
+  const add = (map, key, candidate) => {
     if (!key) return;
-    const list = index.get(key);
+    const list = map.get(key);
     if (list) list.push(candidate);
-    else index.set(key, [candidate]);
+    else map.set(key, [candidate]);
   };
 
   for (const channel of channels) {
@@ -147,12 +197,48 @@ function buildChannelIndex(channels) {
     // "closed" resta in indice con priorità bassa: molti canali segnati chiusi
     // da iptv-org sono ancora in onda (es. Rai Scuola).
     const candidate = { id: channel.id, name, country, closed: Boolean(channel.closed) };
-    add(normalizeChannelName(name), candidate);
-    for (const alt of Array.isArray(channel.alt_names) ? channel.alt_names : []) {
-      add(normalizeChannelName(alt), candidate);
+
+    const names = [name, ...(Array.isArray(channel.alt_names) ? channel.alt_names : [])];
+    const candidateTokens = new Set();
+    for (const entry of names) {
+      const exact = normalizeChannelName(entry);
+      const loose = genericlessKey(entry);
+      add(byKey, exact, candidate);
+      if (loose && loose !== exact) add(byKey, loose, candidate);
+      for (const token of nameTokens(entry)) {
+        if (!GENERIC_WORDS.has(token)) candidateTokens.add(token);
+      }
+    }
+    // Un candidato conta una sola volta per token, altrimenti i suggerimenti
+    // gonfiano la percentuale di corrispondenza.
+    for (const token of candidateTokens) add(byToken, token, candidate);
+  }
+
+  return { byKey, byToken };
+}
+
+/** Candidati plausibili per un nome non riconosciuto (per il riepilogo). */
+function suggestCandidates(index, name, limit = 2) {
+  const query = [...new Set(nameTokens(name).filter((token) => !GENERIC_WORDS.has(token)))];
+  if (query.length === 0) return [];
+
+  const scored = new Map();
+  for (const token of query) {
+    for (const candidate of index.byToken.get(token) || []) {
+      const entry = scored.get(candidate.id) || { candidate, hits: 0 };
+      entry.hits += 1;
+      scored.set(candidate.id, entry);
     }
   }
-  return index;
+
+  if (query.length < 2) return [];
+
+  return [...scored.values()]
+    .map((entry) => ({ ...entry, ratio: entry.hits / query.length }))
+    .filter((entry) => entry.ratio >= 0.75)
+    .sort((a, b) => b.ratio - a.ratio || a.candidate.name.length - b.candidate.name.length)
+    .slice(0, limit)
+    .map((entry) => entry.candidate);
 }
 
 /** Parole finali che indicano il paese/feed: "Sky Sport F1 DE", "HGTV ITALY". */
@@ -189,8 +275,9 @@ function splitCountrySuffix(raw) {
   const last = words[words.length - 1].toLowerCase().replace(/[^a-z]/g, '');
   const country = COUNTRY_WORDS[last] || (/^[a-z]{2}$/.test(last) ? last : null);
   if (!country) return null;
-  const key = normalizeChannelName(words.slice(0, -1).join(' '));
-  return key ? { key, country } : null;
+  const base = words.slice(0, -1).join(' ');
+  const key = normalizeChannelName(base);
+  return key ? { base, key, country } : null;
 }
 
 function pickBest(candidates, rawName) {
@@ -213,17 +300,33 @@ function pickBest(candidates, rawName) {
 
 function matchChannelId(index, name) {
   const key = normalizeChannelName(name);
-  const candidates = key ? index.get(key) : null;
-  if (candidates && candidates.length > 0) {
-    const best = pickBest(candidates, name);
-    if (best) return best.id;
-  }
+  const loose = genericlessKey(name);
+  const exactCandidates = index.byKey.get(key) || [];
+  const looseCandidates = loose && loose !== key ? index.byKey.get(loose) || [] : [];
+
+  // Il paese preferito vince anche su un match esatto estero: "Cielo TV" è
+  // Cielo.it, non la Cielo TV dominicana.
+  const exactPreferred = exactCandidates.filter((entry) => entry.country === preferredCountry);
+  const loosePreferred = looseCandidates.filter((entry) => entry.country === preferredCountry);
+  const best = pickBest(
+    exactPreferred.length > 0
+      ? exactPreferred
+      : loosePreferred.length > 0
+        ? loosePreferred
+        : exactCandidates.length > 0
+          ? exactCandidates
+          : looseCandidates,
+    name
+  );
+  if (best) return best.id;
 
   // Il suffisso di paese si usa solo se quel paese esiste davvero in iptv-org,
   // altrimenti meglio nessuna guida che la guida del canale sbagliato.
   const suffix = splitCountrySuffix(name);
   if (suffix) {
-    const inCountry = (index.get(suffix.key) || []).filter((entry) => entry.country === suffix.country);
+    const looseBase = genericlessKey(suffix.base);
+    const pool = [...(index.byKey.get(suffix.key) || []), ...(looseBase ? index.byKey.get(looseBase) || [] : [])];
+    const inCountry = pool.filter((entry) => entry.country === suffix.country);
     const best = pickBest(inCountry, name);
     if (best) return best.id;
   }
@@ -231,19 +334,36 @@ function matchChannelId(index, name) {
   return null;
 }
 
-/** Mappature manuali (nome playlist → id iptv-org). Un valore vuoto = ignora. */
+/** "Rai1.it@SD" → "rai1.it" */
+const baseChannelId = (id) => String(id || '').split('@')[0].trim().toLowerCase();
+
+/**
+ * Mappature manuali.
+ *  - "nome playlist": "IdIptvOrg" → forza l'id
+ *  - "nome playlist": ""          → il canale non entra in guida
+ *  - "_suppressIds": ["Id", ...]  → nessuna guida per quegli id (anche se già in lista)
+ */
 async function loadAliases() {
+  const byName = new Map();
+  const suppressIds = new Set();
   try {
     const raw = JSON.parse(await readFile(new URL('./aliases.json', import.meta.url), 'utf8'));
-    const map = new Map();
-    for (const [name, id] of Object.entries(raw)) {
-      if (typeof name !== 'string' || !name.trim() || typeof id !== 'string') continue;
-      map.set(name.trim().toLowerCase(), id.trim());
+    for (const [name, value] of Object.entries(raw)) {
+      if (name === '_suppressIds') {
+        if (Array.isArray(value)) {
+          for (const id of value) {
+            if (typeof id === 'string' && id.trim()) suppressIds.add(baseChannelId(id));
+          }
+        }
+        continue;
+      }
+      if (typeof name !== 'string' || !name.trim() || typeof value !== 'string') continue;
+      byName.set(name.trim().toLowerCase(), value.trim());
     }
-    return map;
   } catch {
-    return new Map();
+    // aliases.json assente: nessun alias
   }
+  return { byName, suppressIds };
 }
 
 function buildGuideIndex(guides) {
@@ -355,24 +475,40 @@ async function main() {
   const channelIndex = buildChannelIndex(channels);
   const guideIndex = buildGuideIndex(guides);
 
-  const aliases = await loadAliases();
+    const { byName: aliases, suppressIds } = await loadAliases();
+  const isSuppressed = (id) => suppressIds.has(baseChannelId(id));
   const matched = new Map(); // channel id → { quality, name }
   const unmatched = [];
+  const excluded = []; // esclusi di proposito da aliases.json
+  const suppressedNames = new Set(); // alias vuoti: canali da NON mettere in guida
   let aliasHits = 0;
 
   for (const name of names) {
     const aliasId = aliases.get(name.toLowerCase());
     if (aliasId !== undefined) {
       if (aliasId) {
-        matched.set(aliasId, { quality: qualityHint(name), name });
-        aliasHits += 1;
+        if (isSuppressed(aliasId)) excluded.push(name);
+        else {
+          matched.set(aliasId, { quality: qualityHint(name), name });
+          aliasHits += 1;
+        }
+      } else {
+        suppressedNames.add(normalizeChannelName(name));
+        excluded.push(name);
       }
       continue; // alias vuoto: canale ignorato di proposito
     }
 
     const id = matchChannelId(channelIndex, name);
+
     if (!id) {
       unmatched.push(name);
+      continue;
+    }
+
+    // Id volutamente escluso (es. feed estero con programmazione diversa).
+    if (isSuppressed(id)) {
+      excluded.push(name);
       continue;
     }
     const previous = matched.get(id);
@@ -383,6 +519,9 @@ async function main() {
   }
 
   if (aliasHits > 0) logger.log(`- Risolti da aliases.json: **${aliasHits}**`);
+  if (excluded.length > 0) {
+    logger.log(`- Esclusi di proposito (nessuna guida affidabile): **${excluded.length}** — ${excluded.join(', ')}`);
+  }
   logger.log(`- Riconosciuti nel database iptv-org: **${matched.size}**`);
   logger.log(`- Non riconosciuti: **${unmatched.length}**`);
   if (unmatched.length > 0) {
@@ -390,14 +529,21 @@ async function main() {
     logger.log('<details><summary>Canali senza id iptv-org (nessuna guida finché non vengono mappati)</summary>');
     logger.log('');
     for (const name of unmatched.sort((a, b) => a.localeCompare(b, 'it'))) {
-      logger.log(`- ${name}`);
+      const suggestions = suggestCandidates(channelIndex, name);
+      const hint = suggestions.length
+        ? ` → possibili: ${suggestions.map((candidate) => `\`${candidate.id}\` (${candidate.name})`).join(', ')}`
+        : '';
+      logger.log(`- ${name}${hint}`);
     }
     logger.log('');
+    logger.log(
+      'Se una delle "possibili" è giusta, aggiungi la riga in `epg-automation/aliases.json` e rilancia.'
+    );
     logger.log('</details>');
   }
 
   const entryKey = (entry) => `${entry.site}|${entry.site_id}`;
-  const baseId = (id) => String(id || '').split('@')[0].trim().toLowerCase();
+  const baseId = baseChannelId;
 
   const existingByName = new Map();
   const existingByBaseId = new Map();
@@ -460,29 +606,4 @@ async function main() {
   }
 
   const generatedKeys = new Set(generated.map(entryKey));
-  const generatedXmltv = new Set(generated.map((entry) => entry.xmltv_id).filter(Boolean));
-  const generatedBaseIds = new Set(generated.map((entry) => baseId(entry.xmltv_id)));
-
-  const preserved = existing.filter((entry) => {
-    if (usedExisting.has(entryKey(entry))) return true; // voce curata mantenuta e aggiornata
-    if (generatedKeys.has(entryKey(entry))) return false;
-    if (entry.xmltv_id && generatedXmltv.has(entry.xmltv_id)) return false;
-    if (entry.xmltv_id && generatedBaseIds.has(baseId(entry.xmltv_id))) return false;
-    return true;
-  });
-
-  const xml = renderChannelsXml([...generated, ...preserved]);
-  await writeFile(outPath, xml, 'utf8');
-
-  logger.log('');
-  logger.log(`- Voci scritte in \`${outPath}\`: **${generated.length + preserved.length}**`);
-  logger.log(`  - generate: ${generated.length}`);
-  logger.log(`  - conservate dal file precedente: ${preserved.length}`);
-  await logger.summary();
-}
-
-main().catch((err) => {
-  console.error(`\n[generate-channels] ${err.message}\n`);
-  process.exit(1);
-});
-      
+  const generated
