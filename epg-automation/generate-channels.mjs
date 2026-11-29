@@ -5,7 +5,7 @@
  * Perché serve: la guida XMLTV copre solo i canali elencati in miei_canali.xml.
  * Scriverlo a mano significa una riga per ogni canale nuovo. Questo script
  * prende i canali dalle playlist, li riconosce nel database iptv-org e scrive
- * site / site_id / xmltv_id corretti, poi `npm run grab` genera guide.xml.
+ * site / site_id / xmltv_id corretti, poi npm run grab genera guide.xml.
  *
  * Sorgente canali (in ordine di priorità):
  *   1. --input=export.json   (export JSON dell'app)
@@ -61,7 +61,7 @@ function qualityHint(raw) {
 
 async function fetchJson(url) {
   const res = await fetch(url, { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
-  if (!res.ok) throw new Error(`${url} → HTTP ${res.status}`);
+  if (!res.ok) throw new Error(${url} → HTTP ${res.status});
   return res.json();
 }
 
@@ -76,7 +76,7 @@ function createLogger() {
       const target = process.env.GITHUB_STEP_SUMMARY;
       if (!target) return;
       try {
-        await writeFile(target, `${lines.join('\n')}\n`, { flag: 'a' });
+        await writeFile(target, ${lines.join('\n')}\n, { flag: 'a' });
       } catch {
         /* step summary is best effort */
       }
@@ -90,7 +90,7 @@ function collectFromExport(data) {
   const channels = Array.isArray(data) ? data : Array.isArray(data?.channels) ? data.channels : null;
   if (!channels) throw new Error('Formato export non riconosciuto: atteso { channels: [...] }');
   return channels
-    .map((ch) => ch?.title || ch?.name || ch?.channelName || '')
+    .map((ch) => ch?.title  ch?.name  ch?.channelName || '')
     .filter(Boolean);
 }
 
@@ -104,11 +104,11 @@ async function collectFromSupabase() {
     );
   }
 
-  const res = await fetch(`${url}/rest/v1/playlists?select=name,channels`, {
-    headers: { apikey: key, Authorization: `Bearer ${key}` },
+  const res = await fetch(${url}/rest/v1/playlists?select=name,channels, {
+    headers: { apikey: key, Authorization: Bearer ${key} },
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
-  if (!res.ok) throw new Error(`Supabase ha risposto HTTP ${res.status}`);
+  if (!res.ok) throw new Error(Supabase ha risposto HTTP ${res.status});
   const rows = await res.json();
 
   const names = [];
@@ -123,7 +123,7 @@ async function collectFromSupabase() {
 
 async function collectChannelNames() {
   if (inputPath) {
-    if (!existsSync(inputPath)) throw new Error(`File non trovato: ${inputPath}`);
+    if (!existsSync(inputPath)) throw new Error(File non trovato: ${inputPath});
     return collectFromExport(JSON.parse(await readFile(inputPath, 'utf8')));
   }
   return collectFromSupabase();
@@ -191,7 +191,7 @@ function buildChannelIndex(channels) {
   };
 
   for (const channel of channels) {
-    if (!channel || typeof channel.id !== 'string' || channel.is_nsfw) continue;
+    if (!channel  typeof channel.id !== 'string'  channel.is_nsfw) continue;
     const name = channel.name || channel.id;
     const country = channel.id.includes('.') ? channel.id.split('.').pop().toLowerCase() : '';
     // "closed" resta in indice con priorità bassa: molti canali segnati chiusi
@@ -325,7 +325,7 @@ function matchChannelId(index, name) {
   const suffix = splitCountrySuffix(name);
   if (suffix) {
     const looseBase = genericlessKey(suffix.base);
-    const pool = [...(index.byKey.get(suffix.key) || []), ...(looseBase ? index.byKey.get(looseBase) || [] : [])];
+    const pool = [...(index.byKey.get(suffix.key)  []), ...(looseBase ? index.byKey.get(looseBase)  [] : [])];
     const inCountry = pool.filter((entry) => entry.country === suffix.country);
     const best = pickBest(inCountry, name);
     if (best) return best.id;
@@ -357,7 +357,7 @@ async function loadAliases() {
         }
         continue;
       }
-      if (typeof name !== 'string' || !name.trim() || typeof value !== 'string') continue;
+      if (typeof name !== 'string'  !name.trim()  typeof value !== 'string') continue;
       byName.set(name.trim().toLowerCase(), value.trim());
     }
   } catch {
@@ -369,7 +369,7 @@ async function loadAliases() {
 function buildGuideIndex(guides) {
   const index = new Map();
   for (const entry of guides) {
-    if (!entry || !entry.channel || !entry.site || !entry.site_id) continue;
+    if (!entry  !entry.channel  !entry.site || !entry.site_id) continue;
     const list = index.get(entry.channel);
     if (list) list.push(entry);
     else index.set(entry.channel, [entry]);
@@ -439,14 +439,14 @@ function renderChannelsXml(entries) {
   });
 
   for (const entry of sorted) {
-    const dedupeKey = `${entry.site}|${entry.site_id}`;
+    const dedupeKey = ${entry.site}|${entry.site_id};
     if (seen.has(dedupeKey)) continue;
     seen.add(dedupeKey);
-    const xmltv = entry.xmltv_id ? ` xmltv_id="${escapeXml(entry.xmltv_id)}"` : ' xmltv_id=""';
+    const xmltv = entry.xmltv_id ?  xmltv_id="${escapeXml(entry.xmltv_id)}" : ' xmltv_id=""';
     lines.push(
-      `  <channel site="${escapeXml(entry.site)}" site_id="${escapeXml(entry.site_id)}" lang="${escapeXml(
+        <channel site="${escapeXml(entry.site)}" site_id="${escapeXml(entry.site_id)}" lang="${escapeXml(
         entry.lang || 'it'
-      )}"${xmltv}>${escapeXml(entry.name)}</channel>`
+      )}"${xmltv}>${escapeXml(entry.name)}</channel>
     );
   }
 
@@ -463,14 +463,14 @@ async function main() {
   const names = Array.from(
     new Set((await collectChannelNames()).map((name) => String(name).trim()).filter(Boolean))
   );
-  logger.log(`- Canali nelle playlist: **${names.length}**`);
+  logger.log(- Canali nelle playlist: **${names.length}**);
 
   const existing = existsSync(outPath) ? parseExisting(await readFile(outPath, 'utf8')) : [];
   const preferredSites = new Set(existing.map((entry) => entry.site));
 
   const [channels, guides] = await Promise.all([
-    fetchJson(`${API}/channels.json`),
-    fetchJson(`${API}/guides.json`),
+    fetchJson(${API}/channels.json),
+    fetchJson(${API}/guides.json),
   ]);
   const channelIndex = buildChannelIndex(channels);
   const guideIndex = buildGuideIndex(guides);
@@ -514,16 +514,16 @@ async function main() {
     const previous = matched.get(id);
     const quality = qualityHint(name);
     if (!previous || (quality && !previous.quality)) {
-      matched.set(id, { quality: quality || previous?.quality || null, name });
+      matched.set(id, { quality: quality  previous?.quality  null, name });
     }
   }
 
-  if (aliasHits > 0) logger.log(`- Risolti da aliases.json: **${aliasHits}**`);
+  if (aliasHits > 0) logger.log(- Risolti da aliases.json: **${aliasHits}**);
   if (excluded.length > 0) {
-    logger.log(`- Esclusi di proposito (nessuna guida affidabile): **${excluded.length}** — ${excluded.join(', ')}`);
+    logger.log(- Esclusi di proposito (nessuna guida affidabile): **${excluded.length}** — ${excluded.join(', ')});
   }
-  logger.log(`- Riconosciuti nel database iptv-org: **${matched.size}**`);
-  logger.log(`- Non riconosciuti: **${unmatched.length}**`);
+  logger.log(- Riconosciuti nel database iptv-org: **${matched.size}**);
+  logger.log(- Non riconosciuti: **${unmatched.length}**);
   if (unmatched.length > 0) {
     logger.log('');
     logger.log('<details><summary>Canali senza id iptv-org (nessuna guida finché non vengono mappati)</summary>');
@@ -531,18 +531,18 @@ async function main() {
     for (const name of unmatched.sort((a, b) => a.localeCompare(b, 'it'))) {
       const suggestions = suggestCandidates(channelIndex, name);
       const hint = suggestions.length
-        ? ` → possibili: ${suggestions.map((candidate) => `\`${candidate.id}\` (${candidate.name})`).join(', ')}`
+        ?  → possibili: ${suggestions.map((candidate) => \${candidate.id}\ (${candidate.name})).join(', ')}
         : '';
-      logger.log(`- ${name}${hint}`);
+      logger.log(- ${name}${hint});
     }
     logger.log('');
     logger.log(
-      'Se una delle "possibili" è giusta, aggiungi la riga in `epg-automation/aliases.json` e rilancia.'
+      'Se una delle "possibili" è giusta, aggiungi la riga in epg-automation/aliases.json e rilancia.'
     );
     logger.log('</details>');
   }
 
-  const entryKey = (entry) => `${entry.site}|${entry.site_id}`;
+  const entryKey = (entry) => ${entry.site}|${entry.site_id};
   const baseId = baseChannelId;
 
   const existingByName = new Map();
@@ -565,7 +565,7 @@ async function main() {
   for (const [channelId, info] of matched) {
     const entries = guideIndex.get(channelId);
     const chosen = entries && entries.length > 0 ? pickGuideEntry(entries, info.quality, preferredSites) : null;
-    const xmltvId = chosen ? (chosen.feed ? `${chosen.channel}@${chosen.feed}` : chosen.channel) : null;
+    const xmltvId = chosen ? (chosen.feed ? ${chosen.channel}@${chosen.feed} : chosen.channel) : null;
 
     // 1. Una voce già curata a mano per questo canale resta dov'è: le si
     //    aggiunge solo l'xmltv_id mancante (i 33 canali senza id della lista).
@@ -599,11 +599,39 @@ async function main() {
   }
 
   if (filledIds > 0) {
-    logger.log(`- Id aggiunti a voci già presenti: **${filledIds}**`);
+    logger.log(- Id aggiunti a voci già presenti: **${filledIds}**);
   }
   if (withoutGuide.length > 0) {
-    logger.log(`- Riconosciuti ma senza guida iptv-org: **${withoutGuide.length}**`);
+    logger.log(- Riconosciuti ma senza guida iptv-org: **${withoutGuide.length}**);
   }
 
   const generatedKeys = new Set(generated.map(entryKey));
-  const generated
+  const generatedXmltv = new Set(generated.map((entry) => entry.xmltv_id).filter(Boolean));
+  const generatedBaseIds = new Set(generated.map((entry) => baseId(entry.xmltv_id)));
+
+  const preserved = existing.filter((entry) => {
+    // Alias vuoto o id escluso: la riga va togliata anche se era già in guida
+    // (altrimenti il merge conserva quella sbagliata).
+    if (suppressedNames.has(normalizeChannelName(entry.name))) return false;
+    if (entry.xmltv_id && isSuppressed(entry.xmltv_id)) return false;
+    if (usedExisting.has(entryKey(entry))) return true; // voce curata mantenuta e aggiornata
+    if (generatedKeys.has(entryKey(entry))) return false;
+    if (entry.xmltv_id && generatedXmltv.has(entry.xmltv_id)) return false;
+    if (entry.xmltv_id && generatedBaseIds.has(baseId(entry.xmltv_id))) return false;
+    return true;
+  });
+
+  const xml = renderChannelsXml([...generated, ...preserved]);
+  await writeFile(outPath, xml, 'utf8');
+
+  logger.log('');
+  logger.log(- Voci scritte in \${outPath}\: **${generated.length + preserved.length}**);
+  logger.log(  - generate: ${generated.length});
+  logger.log(  - conservate dal file precedente: ${preserved.length});
+  await logger.summary();
+}
+
+main().catch((err) => {
+  console.error(\n[generate-channels] ${err.message}\n);
+  process.exit(1);
+});
