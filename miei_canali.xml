@@ -1,6 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
-  <!-- Rai -->
+  <channel site="mediasetinfinity.mediaset.it" site_id="LB" lang="it" xmltv_id="20.it@SD">20 Mediaset</channel>
+  <channel site="guida.tv" site_id="55717668/7-gold" lang="it" xmltv_id="7Gold.it@SD">7 Gold</channel>
+  <channel site="tvprofil.com" site_id="ba/tvprogram#arena-sport-1-ba" lang="hr" xmltv_id="ArenaSport1.ba@SD">Arena Sport 1 BiH</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1290" lang="fr" xmltv_id="beINSports1.qa@France">beIN SPORTS 1</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1304" lang="fr" xmltv_id="beINSports2.qa@France">beIN SPORTS 2</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1335" lang="fr" xmltv_id="beINSports3.qa@France">beIN SPORTS 3</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KB" lang="it" xmltv_id="Boing.it@SD">Boing</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="C5" lang="it" xmltv_id="Canale5.it@SD">Canale 5</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="LA" lang="it" xmltv_id="Cartoonito.it@SD">Cartoonito</channel>
+  <channel site="tivu.tv" site_id="280" lang="it" xmltv_id="">Cielo HD</channel>
+  <channel site="tivu.tv" site_id="273" lang="it" xmltv_id="Cine34.it@SD">CIne 34 HD</channel>
+  <channel site="vodafone.pt" site_id="2785" lang="pt" xmltv_id="CubavisionInternacional.cu@SD">Cubavisión</channel>
+  <channel site="vodafone.pt" site_id="3885" lang="pt" xmltv_id="DAZN1.uk@Portugal">DAZN 1 PT</channel>
+  <channel site="vodafone.pt" site_id="3886" lang="pt" xmltv_id="DAZN2.uk@Portugal">DAZN 2 PT</channel>
+  <channel site="vodafone.pt" site_id="3887" lang="pt" xmltv_id="DAZN3.uk@Portugal">DAZN 3 PT</channel>
+  <channel site="vodafone.pt" site_id="3888" lang="pt" xmltv_id="DAZN4.uk@Portugal">DAZN 4 PT</channel>
+  <channel site="vodafone.pt" site_id="3889" lang="pt" xmltv_id="DAZN5.uk@Portugal">DAZN 5 PT</channel>
+  <channel site="vodafone.pt" site_id="3890" lang="pt" xmltv_id="DAZN6.uk@Portugal">DAZN 6 PT</channel>
+  <channel site="tivu.tv" site_id="262" lang="it" xmltv_id="">Discovery Turbo</channel>
+  <channel site="tivu.tv" site_id="32" lang="it" xmltv_id="DMAX.it@SD">DMAX HD</channel>
+  <channel site="guida.tv" site_id="68797878/donna-tv" lang="it" xmltv_id="DonnaTV.it@SD">Donna TV</channel>
+  <channel site="programtv.onet.pl" site_id="eleven-208" lang="pl" xmltv_id="ElevenSports1.pl@SD">Eleven Sports 1</channel>
+  <channel site="programtv.onet.pl" site_id="eleven-sports-212" lang="pl" xmltv_id="ElevenSports2.pl@SD">Eleven Sports 2</channel>
+  <channel site="programtv.onet.pl" site_id="eleven-extra-531" lang="pl" xmltv_id="ElevenSports3.pl@SD">Eleven Sports 3</channel>
+  <channel site="programtv.onet.pl" site_id="eleven-sports-4-607" lang="pl" xmltv_id="ElevenSports4.pl@SD">Eleven Sports 4</channel>
+  <channel site="sky.com" site_id="IT#3073" lang="it" xmltv_id="Eurosport1.fr@Italy">Eurosport 1</channel>
+  <channel site="sky.com" site_id="IT#150" lang="it" xmltv_id="Eurosport2.fr@Italy">Eurosport 2</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="FU" lang="it" xmltv_id="Focus.it@SD">Focus</channel>
+  <channel site="tivu.tv" site_id="263" lang="it" xmltv_id="">Food Network HD</channel>
+  <channel site="france.tv" site_id="sport" lang="fr" xmltv_id="">France Télévisions Sport</channel>
+  <channel site="france.tv" site_id="france-2" lang="fr" xmltv_id="France2.fr">France 2</channel>
+  <channel site="france.tv" site_id="france-3" lang="fr" xmltv_id="France3.fr">France 3</channel>
+  <channel site="tivu.tv" site_id="259" lang="it" xmltv_id="">Giallo HD</channel>
+  <channel site="tivu.tv" site_id="287" lang="it" xmltv_id="">HGTV ITALY HD</channel>
+  <channel site="guida.tv" site_id="73788469/inter-tv" lang="it" xmltv_id="InterTV.it@SD">Inter TV</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KI" lang="it" xmltv_id="Iris.it@SD">Iris</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="I1" lang="it" xmltv_id="Italia1.it@SD">Italia 1</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="I2" lang="it" xmltv_id="Italia2.it@SD">Italia 2</channel>
+  <channel site="movistarplus.es" site_id="TVE" lang="es" xmltv_id="La1.es@SD">LA 1</channel>
+  <channel site="movistarplus.es" site_id="LA2" lang="es" xmltv_id="La2.es@SD">LA 2</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KA" lang="it" xmltv_id="La5.it@SD">La5</channel>
+  <channel site="guida.tv" site_id="766555/la-7" lang="it" xmltv_id="LA7.it@SD">LA 7</channel>
+  <channel site="tivu.tv" site_id="17" lang="it" xmltv_id="La7Cinema.it@HD">LA7CINEMA</channel>
+  <channel site="movistarplus.es" site_id="MLIGS2" lang="es" xmltv_id="LaLigaHypermotion2.es@SD">LALIGA TV HYPERMOTION 2</channel>
+  <channel site="movistarplus.es" site_id="MLIGS3" lang="es" xmltv_id="LaLigaHypermotion3.es@SD">LALIGA TV HYPERMOTION 3</channel>
+  <channel site="telenet.tv" site_id="launehd" lang="fr" xmltv_id="LaUne.be@SD">La Une HD</channel>
+  <channel site="tv-programme.telecablesat.fr" site_id="1401" lang="fr" xmltv_id="LEquipe.fr@SD">L&amp;apos;Equipe</channel>
+  <channel site="mon-programme-tv.be" site_id="13/programme-television-m6" lang="fr" xmltv_id="M6.fr@HD">M6</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KQ" lang="it" xmltv_id="MediasetExtra.it@SD">Mediaset Extra</channel>
+  <channel site="mujtvprogram.cz" site_id="17" lang="cs" xmltv_id="NovaSport1.cz@SD">Nova Sport 1</channel>
+  <channel site="mujtvprogram.cz" site_id="466" lang="cs" xmltv_id="NovaSport2.cz@SD">Nova Sport 2</channel>
+  <channel site="guida.tv" site_id="68748486/nove" lang="it" xmltv_id="Nove.it@SD">Nove</channel>
+  <channel site="programetv.ro" site_id="prima-sport-1" lang="ro" xmltv_id="PrimaSport1.ro@SD">Prima Sport 1</channel>
+  <channel site="programetv.ro" site_id="prima-sport-2" lang="ro" xmltv_id="PrimaSport2.ro@SD">Prima Sport 2</channel>
+  <channel site="programetv.ro" site_id="prima-sport-3" lang="ro" xmltv_id="PrimaSport3.ro@SD">Prima Sport 3</channel>
+  <channel site="programetv.ro" site_id="prima-sport-4" lang="ro" xmltv_id="PrimaSport4.ro@SD">Prima Sport 4</channel>
+  <channel site="tivu.tv" site_id="130" lang="it" xmltv_id="QVC.it@SD">QVC HD</channel>
+  <channel site="raiplay.it" site_id="rai-radio-2" lang="it" xmltv_id="">RAI RADIO 2</channel>
   <channel site="raiplay.it" site_id="rai-1" lang="it" xmltv_id="Rai1.it@SD">RAI 1</channel>
   <channel site="raiplay.it" site_id="rai-2" lang="it" xmltv_id="Rai2.it@SD">RAI 2</channel>
   <channel site="raiplay.it" site_id="rai-3" lang="it" xmltv_id="Rai3.it@HD">RAI 3</channel>
@@ -9,100 +66,72 @@
   <channel site="raiplay.it" site_id="rai-gulp" lang="it" xmltv_id="RaiGulp.it@SD">RAI GULP</channel>
   <channel site="raiplay.it" site_id="rai-movie" lang="it" xmltv_id="RaiMovie.it@SD">RAI MOVIE</channel>
   <channel site="raiplay.it" site_id="rai-news-24" lang="it" xmltv_id="RaiNews24.it@SD">RAI NEWS 24</channel>
+  <channel site="raiplay.it" site_id="raiplay" lang="it" xmltv_id="">RAIPLAY</channel>
+  <channel site="raiplay.it" site_id="raiplay-2" lang="it" xmltv_id="">RAIPLAY 2</channel>
+  <channel site="raiplay.it" site_id="raiplay-3" lang="it" xmltv_id="">RAIPLAY 3</channel>
   <channel site="raiplay.it" site_id="rai-premium" lang="it" xmltv_id="RaiPremium.it@SD">RAI PREMIUM</channel>
-  <channel site="raiplay.it" site_id="rai-radio-2" lang="it" xmltv_id="">RAI RADIO 2</channel>
   <channel site="raiplay.it" site_id="rai-scuola" lang="it" xmltv_id="RaiScuola.it@SD">RAI SCUOLA</channel>
   <channel site="raiplay.it" site_id="rai-sport" lang="it" xmltv_id="RaiSport.it@SD">RAI SPORT</channel>
   <channel site="raiplay.it" site_id="rai-storia" lang="it" xmltv_id="RaiStoria.it@SD">RAI STORIA</channel>
   <channel site="raiplay.it" site_id="rai-yoyo" lang="it" xmltv_id="RaiYoyo.it@SD">RAI YOYO</channel>
-  <channel site="raiplay.it" site_id="raiplay" lang="it" xmltv_id="">RAIPLAY</channel>
-  <channel site="raiplay.it" site_id="raiplay-2" lang="it" xmltv_id="">RAIPLAY 2</channel>
-  <channel site="raiplay.it" site_id="raiplay-3" lang="it" xmltv_id="">RAIPLAY 3</channel>
-
-  <!-- Mediaset -->
-  <channel site="mediasetinfinity.mediaset.it" site_id="C5" lang="it" xmltv_id="Canale5.it@SD">Canale 5</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="FU" lang="it" xmltv_id="Focus.it@SD">Focus</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="I1" lang="it" xmltv_id="Italia1.it@SD">Italia 1</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="I2" lang="it" xmltv_id="Italia2.it@SD">Italia 2</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="KA" lang="it" xmltv_id="La5.it@SD">La5</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="KB" lang="it" xmltv_id="Boing.it@SD">Boing</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="KF" lang="it" xmltv_id="TGCom24.it@SD">TGCom 24</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="KI" lang="it" xmltv_id="Iris.it@SD">Iris</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="KQ" lang="it" xmltv_id="MediasetExtra.it@SD">Mediaset Extra</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="LA" lang="it" xmltv_id="Cartoonito.it@SD">Cartoonito</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="LB" lang="it" xmltv_id="20.it@SD">20 Mediaset</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="LT" lang="it" xmltv_id="TopCrime.it@SD">Top Crime</channel>
+  <channel site="tivu.tv" site_id="19" lang="it" xmltv_id="RealTime.it@SD">Real time HD</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="R4" lang="it" xmltv_id="Rete4.it@SD">Rete 4</channel>
-  
-  <!-- DTT&Sky Guida tv -->
-  <channel site="sky.com" site_id="IT#3073" lang="it" xmltv_id="Eurosport1.fr@Italy">Eurosport 1</channel>
-  <channel site="sky.com" site_id="IT#150" lang="it" xmltv_id="Eurosport2.fr@Italy">Eurosport 2</channel>
-  <channel site="tivu.tv" site_id="280" lang="it" logo="https://services.tivulaguida.it/uploads/channel/443ff8a73f650bd1ac9aca73887b198d39d7ce78.png" xmltv_id="">Cielo HD</channel>
-  <channel site="tivu.tv" site_id="287" lang="it" logo="https://services.tivulaguida.it/uploads/channel/45e9daf7597069fdc10484c2c6d446b23736378f.png" xmltv_id="">HGTV ITALY HD</channel>
-  <channel site="guida.tv" site_id="68748486/nove" lang="it" xmltv_id="Nove.it@SD">Nove</channel>
-  <channel site="guida.tv" site_id="766555/la-7" lang="it" xmltv_id="LA7.it@SD">LA 7</channel>
-  <channel site="tivu.tv" site_id="279" lang="it" logo="https://services.tivulaguida.it/uploads/channel/b4879a78670aa64de3fbb0010ade8b85d2654dac.png" xmltv_id="">TV8 HD</channel>
-  <channel site="guida.tv" site_id="55717668/7-gold" lang="it" xmltv_id="7Gold.it@SD">7 Gold</channel>
-  <channel site="tivu.tv" site_id="273" lang="it" logo="https://services.tivulaguida.it/uploads/channel/08f1deb7aa1b566817174fde164ee21b3d409b3e.png" xmltv_id="">CIne 34 HD</channel>
-  <channel site="tivu.tv" site_id="32" lang="it" logo="https://services.tivulaguida.it/uploads/channel/686e4fbef1e455f8b84898fe5bcb20ac254cbe52.png" xmltv_id="">DMAX HD</channel>
-  <channel site="guida.tv" site_id="68797878/donna-tv" lang="it" xmltv_id="DonnaTV.it@SD">Donna TV</channel>
-  <channel site="tivu.tv" site_id="263" lang="it" logo="https://services.tivulaguida.it/uploads/channel/e9435365a7819c40e428014040994eceeece5f47.png" xmltv_id="">Food Network HD</channel>
-  <channel site="tivu.tv" site_id="259" lang="it" logo="https://services.tivulaguida.it/uploads/channel/8615b4f769eb71cc703f412eca2caaf379a95dcb.png" xmltv_id="">Giallo HD</channel>
-  <channel site="tivu.tv" site_id="262" lang="it" logo="https://services.tivulaguida.it/uploads/channel/98f7bc0c6c6cb9b9320017d30c1fa9fd010f6d5d.png" xmltv_id="">Discovery Turbo</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11342" lang="it" xmltv_id="Twentyseven.it@HD">27Twentyseven HD</channel>
-  <channel site="tivu.tv" site_id="130" lang="it" logo="https://services.tivulaguida.it/uploads/channel/0f9bccc2d8a320151ac559b5de479473817bee1a.png" xmltv_id="">QVC HD</channel>
-  <channel site="guida.tv" site_id="73788469/inter-tv" lang="it" xmltv_id="InterTV.it@SD">Inter TV</channel>
-  <channel site="guida.tv" site_id="73838580/super" lang="it" xmltv_id="Super.it@SD">Super!</channel>
-  <channel site="guida.tv" site_id="73845048/tv-2000" lang="it" xmltv_id="TV2000.it@SD">TV 2000</channel>
-  <channel site="tivu.tv" site_id="17" lang="it" logo="https://services.tivulaguida.it/uploads/channel/7936e4433244cda72edae01e137e5ec0b691581c.png" xmltv_id="">LA7CINEMA</channel>
-  <channel site="tivu.tv" site_id="19" lang="it" logo="https://services.tivulaguida.it/uploads/channel/a1add1159f8dfa51d8a10c84e661d19165ed64e5.png" xmltv_id="">Real time HD</channel>
-  <channel site="guida.tv" site_id="82847673/rtl-1025" lang="it" xmltv_id="RTL1025TV.it@SD">RTL 102.5</channel>
-  <channel site="guida.tv" site_id="83495456/sky-tg24" lang="it" xmltv_id="SkyTG24.it@SD">Sky TG24</channel>
-  <channel site="guida.tv" site_id="83807384/sport-italia" lang="it" xmltv_id="Sportitalia.it@SD">Sport Italia</channel>
-  <channel site="guida.tv" site_id="83847273/super-tennis-hd" lang="it" xmltv_id="SuperTennis.it@HD">Super Tennis HD</channel>
-  <channel site="guida.tv" site_id="84675052/top-calcio-24" lang="it" xmltv_id="TopCalcio24.it@SD">Top Calcio 24</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11402" logo="https://upload.wikimedia.org/wikipedia/commons/1/19/DAZN_1.png" lang="it" xmltv_id="ZonaDAZN.it@SD">DAZN 1</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9113" lang="it" xmltv_id="SkySportCalcio.it@SD">Sky Sport Calcio</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11346" lang="it" xmltv_id="SkySportUno.it@SD">Sky Sport Uno</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9093" lang="it" xmltv_id="SkySportArena.it@SD">Sky Sport Arena</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9096" lang="it" xmltv_id="SkySportF1.it@SD">Sky Sport F1</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9094" lang="it" xmltv_id="SkySport24.it@SD">Sky Sport24</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9102" lang="it" xmltv_id="SkySportMotoGP.it@SD">Sky Sport MotoGP</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11237" lang="it" xmltv_id="SkySportTennis.it@SD">Sky Sport Tennis</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11494" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Sky_Sport_-_Logo_2026.svg/960px-Sky_Sport_-_Logo_2026.svg.png" lang="it" xmltv_id="SkySport253.it@SD">Sky Sport 253</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11496" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Sky_Sport_-_Logo_2026.svg/960px-Sky_Sport_-_Logo_2026.svg.png" lang="it" xmltv_id="SkySport252.it@SD">Sky Sport 252</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11497" lang="it" xmltv_id="SkySport251.it@SD">Sky Sport 251</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11909" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sky_Sport_Mix_Logo_2022.svg/3840px-Sky_Sport_Mix_Logo_2022.svg.png" lang="it" xmltv_id="SkySportMix.it@SD">Sky Sport Mix</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9103" lang="it" xmltv_id="SkySportMax.it@SD">Sky Sport Max</channel>
-
-  <!-- Svizzera -->
   <channel site="tv.blue.ch" site_id="356" lang="it" xmltv_id="RSILa1.ch@SD">RSI La 1</channel>
   <channel site="tv.blue.ch" site_id="357" lang="it" xmltv_id="RSILa2.ch@SD">RSI LA 2</channel>
-
-  <!-- France TV -->
-  <channel site="france.tv" site_id="france-2" lang="fr" xmltv_id="France2.fr">France 2</channel>
-  <channel site="france.tv" site_id="france-3" lang="fr" xmltv_id="France3.fr">France 3</channel>
-  <channel site="france.tv" site_id="sport" lang="fr" logo="https://static.wikia.nocookie.net/logopedia/images/b/b4/France.tv_Sport_2026.png" xmltv_id="">France Télévisions Sport</channel>
-  <!-- L'Equipe ed M6 -->
-  <channel site="mon-programme-tv.be" site_id="13/programme-television-m6" lang="fr" xmltv_id="M6.fr@HD">M6</channel>
-  <channel site="tv-programme.telecablesat.fr" site_id="1401" lang="fr" xmltv_id="LEquipe.fr@SD">L&apos;Equipe</channel>
-
-  <!-- Belgio -->
-  <channel site="telenet.tv" site_id="launehd" lang="fr" xmltv_id="LaUne.be@SD">La Une HD</channel>
-  <channel site="mon-programme-tv.be" site_id="1916/programme-television-tipik" lang="fr" xmltv_id="Tipik.be@SD">TIPIK</channel>
-  <channel site="telenet.tv" site_id="eenhd" lang="nl" logo="https://images.seeklogo.com/logo-png/48/1/vrt-1-logo-png_seeklogo-481706.png" xmltv_id="">VRT 1</channel>
-  <channel site="telenet.tv" site_id="ketnetcanvashd" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/VRT_Canvas_2023.svg/1280px-VRT_Canvas_2023.svg.png" lang="nl" xmltv_id="">VRT CANVAS</channel>
-  
-  <!-- Dazn e Sport TV Portogallo -->
-  <channel site="vodafone.pt" site_id="2785" lang="pt" xmltv_id="CubavisionInternacional.cu@SD">Cubavisión</channel>
-  <channel site="vodafone.pt" site_id="3885" lang="pt" xmltv_id="DAZN1.uk@Portugal">DAZN 1 PT</channel>
-  <channel site="vodafone.pt" site_id="3886" lang="pt" xmltv_id="DAZN2.uk@Portugal">DAZN 2 PT</channel>
-  <channel site="vodafone.pt" site_id="3887" lang="pt" xmltv_id="DAZN3.uk@Portugal">DAZN 3 PT</channel>
-  <channel site="vodafone.pt" site_id="3888" lang="pt" xmltv_id="DAZN4.uk@Portugal">DAZN 4 PT</channel>
-  <channel site="vodafone.pt" site_id="3889" lang="pt" xmltv_id="DAZN5.uk@Portugal">DAZN 5 PT</channel>
-  <channel site="vodafone.pt" site_id="3890" lang="pt" xmltv_id="DAZN6.uk@Portugal">DAZN 6 PT</channel>
+  <channel site="guida.tv" site_id="82847673/rtl-1025" lang="it" xmltv_id="RTL1025TV.it@SD">RTL 102.5</channel>
   <channel site="vodafone.pt" site_id="3028" lang="pt" xmltv_id="RTP1.pt@HD">RTP1</channel>
   <channel site="vodafone.pt" site_id="2825" lang="pt" xmltv_id="RTP2.pt@HD">RTP2</channel>
+  <channel site="sky.com" site_id="DE#268" lang="de" xmltv_id="SkySport1.de@HD">Sky Sport 1 HD</channel>
+  <channel site="sky.com" site_id="DE#269" lang="de" xmltv_id="SkySport10.de@HD">Sky Sport 10 HD</channel>
+  <channel site="sky.com" site_id="DE#278" lang="de" xmltv_id="SkySport2.de@HD">Sky Sport 2 HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9094" lang="it" xmltv_id="SkySport24.it@SD">Sky Sport24</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11497" lang="it" xmltv_id="SkySport251.it@SD">Sky Sport 251</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11496" lang="it" xmltv_id="SkySport252.it@SD">Sky Sport 252</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11494" lang="it" xmltv_id="SkySport253.it@SD">Sky Sport 253</channel>
+  <channel site="sky.com" site_id="DE#288" lang="de" xmltv_id="SkySport3.de@HD">Sky Sport 3 HD</channel>
+  <channel site="sky.com" site_id="DE#298" lang="de" xmltv_id="SkySport4.de@HD">Sky Sport 4 HD</channel>
+  <channel site="sky.com" site_id="DE#308" lang="de" xmltv_id="SkySport5.de@HD">Sky Sport 5 HD</channel>
+  <channel site="sky.com" site_id="DE#318" lang="de" xmltv_id="SkySport6.de@HD">Sky Sport 6 HD</channel>
+  <channel site="sky.com" site_id="DE#328" lang="de" xmltv_id="SkySport7.de@HD">Sky Sport 7 HD</channel>
+  <channel site="sky.com" site_id="DE#338" lang="de" xmltv_id="SkySport8.de@HD">Sky Sport 8 HD</channel>
+  <channel site="sky.com" site_id="DE#258" lang="de" xmltv_id="SkySport9.de@HD">Sky Sport 9 HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9093" lang="it" xmltv_id="SkySportArena.it@SD">Sky Sport Arena</channel>
+  <channel site="programtv.onet.pl" site_id="sky-sport-austria-444" lang="de" xmltv_id="SkySportAustria1.at@SD">Sky Sport Austria</channel>
+  <channel site="sky.com" site_id="DE#329" lang="de" xmltv_id="SkySportAustria2.at@HD">Sky Sport Austria 2 HD</channel>
+  <channel site="sky.com" site_id="DE#339" lang="de" xmltv_id="SkySportAustria3.at@HD">Sky Sport Austria 3 HD</channel>
+  <channel site="sky.com" site_id="DE#259" lang="de" xmltv_id="SkySportAustria4.at@HD">Sky Sport Austria 4 HD</channel>
+  <channel site="sky.com" site_id="DE#326" lang="de" xmltv_id="SkySportAustria5.at@HD">Sky Sport Austria 5 HD</channel>
+  <channel site="sky.com" site_id="DE#342" lang="de" xmltv_id="SkySportAustria6.at@HD">Sky Sport Austria 6 HD</channel>
+  <channel site="sky.com" site_id="DE#261" lang="de" xmltv_id="SkySportAustria7.at@HD">Sky Sport Austria 7 HD</channel>
+  <channel site="sky.com" site_id="DE#262" lang="de" xmltv_id="SkySportAustria8.at@HD">Sky Sport Austria 8 HD</channel>
+  <channel site="sky.com" site_id="DE#267" lang="de" xmltv_id="SkySportBundesliga1.de@HD">Sky Sport Bundesliga 1 HD</channel>
+  <channel site="sky.com" site_id="DE#277" lang="de" xmltv_id="SkySportBundesliga2.de@HD">Sky Sport Bundesliga 2 HD</channel>
+  <channel site="sky.com" site_id="DE#287" lang="de" xmltv_id="SkySportBundesliga3.de@HD">Sky Sport Bundesliga 3 HD</channel>
+  <channel site="sky.com" site_id="DE#297" lang="de" xmltv_id="SkySportBundesliga4.de@HD">Sky Sport Bundesliga 4 HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9113" lang="it" xmltv_id="SkySportCalcio.it@SD">Sky Sport Calcio</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9096" lang="it" xmltv_id="SkySportF1.it@SD">Sky Sport F1</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9103" lang="it" xmltv_id="SkySportMax.it@SD">Sky Sport Max</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11909" lang="it" xmltv_id="SkySportMix.it@SD">Sky Sport Mix</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9102" lang="it" xmltv_id="SkySportMotoGP.it@SD">Sky Sport MotoGP</channel>
+  <channel site="sky.com" site_id="DE#145" lang="de" xmltv_id="SkySportPremierLeague.de@HD">Sky Sport Premier League HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11237" lang="it" xmltv_id="SkySportTennis.it@SD">Sky Sport Tennis</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11346" lang="it" xmltv_id="SkySportUno.it@SD">Sky Sport Uno</channel>
+  <channel site="guida.tv" site_id="83495456/sky-tg24" lang="it" xmltv_id="SkyTG24.it@SD">Sky TG24</channel>
+  <channel site="mujtvprogram.cz" site_id="61" lang="cs" xmltv_id="Sport1.cz@SD">Sport 1</channel>
+  <channel site="mujtvprogram.cz" site_id="93" lang="cs" xmltv_id="Sport2.cz@SD">Sport 2</channel>
+  <channel site="guida.tv" site_id="83807384/sport-italia" lang="it" xmltv_id="Sportitalia.it@SD">Sport Italia</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696529448021" lang="hr" xmltv_id="">SportKlub 10</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="704057896278" lang="hr" xmltv_id="">SportKlub 11</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="708158504296" lang="hr" xmltv_id="">SportKlub 12</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696524328149" lang="hr" xmltv_id="">SportKlub 6</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696529959967" lang="hr" xmltv_id="">SportKlub 7</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696523816253" lang="hr" xmltv_id="">SportKlub 8</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696529447952" lang="hr" xmltv_id="">SportKlub 9</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696524328080" lang="hr" xmltv_id="SportKlub1.nl@Serbia">SportKlub 1</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696528936296" lang="hr" xmltv_id="SportKlub2.nl@Serbia">SportKlub 2</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696530472226" lang="hr" xmltv_id="SportKlub3.nl@Serbia">SportKlub 3</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696530983951" lang="hr" xmltv_id="SportKlub4.nl@Serbia">SportKlub 4</channel>
+  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696521768448" lang="hr" xmltv_id="SportKlub5.nl@Serbia">SportKlub 5</channel>
   <channel site="vodafone.pt" site_id="2687" lang="pt" xmltv_id="SportTV1.pt@SD">SportTV1</channel>
   <channel site="vodafone.pt" site_id="2688" lang="pt" xmltv_id="SportTV2.pt@SD">SportTV2</channel>
   <channel site="vodafone.pt" site_id="2689" lang="pt" xmltv_id="SportTV3.pt@SD">SportTV3</channel>
@@ -110,39 +139,21 @@
   <channel site="vodafone.pt" site_id="2691" lang="pt" xmltv_id="SportTV5.pt@SD">SportTV5</channel>
   <channel site="vodafone.pt" site_id="7250" lang="pt" xmltv_id="SportTV6.pt@SD">SportTV6</channel>
   <channel site="vodafone.pt" site_id="8743" lang="pt" xmltv_id="SportTV7.pt@SD">SportTV7</channel>
-
-  <!-- Polonia -->
-  <channel site="programtv.onet.pl" site_id="eleven-208" lang="pl" xmltv_id="ElevenSports1.pl@SD">Eleven Sports 1</channel>
-  <channel site="programtv.onet.pl" site_id="eleven-sports-212" lang="pl" xmltv_id="ElevenSports2.pl@SD">Eleven Sports 2</channel>
-  <channel site="programtv.onet.pl" site_id="eleven-extra-531" lang="pl" xmltv_id="ElevenSports3.pl@SD">Eleven Sports 3</channel>
-  <channel site="programtv.onet.pl" site_id="eleven-sports-4-607" lang="pl" xmltv_id="ElevenSports4.pl@SD">Eleven Sports 4</channel>
-
-  <!-- Spagna -->
-  <channel site="movistarplus.es" site_id="TDEP" lang="es" logo="https://upload.wikimedia.org/wikipedia/commons/3/36/Tve_teledeporte.png" xmltv_id="">Teledeporte</channel>
-  <channel site="movistarplus.es" site_id="LA2" lang="es" logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Logo_La_2.svg/960px-Logo_La_2.svg.png" xmltv_id="">LA 2</channel>
-  <channel site="movistarplus.es" site_id="TVE" lang="es" logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Logo_La_1.svg/960px-Logo_La_1.svg.png" xmltv_id="">LA 1</channel>
-
-  <!-- UK -->
+  <channel site="guida.tv" site_id="73838580/super" lang="it" xmltv_id="Super.it@SD">Super!</channel>
+  <channel site="guida.tv" site_id="83847273/super-tennis-hd" lang="it" xmltv_id="SuperTennis.it@HD">Super Tennis HD</channel>
+  <channel site="movistarplus.es" site_id="TDEP" lang="es" xmltv_id="Teledeporte.es@SD">Teledeporte</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="KF" lang="it" xmltv_id="TGCom24.it@SD">TGCom 24</channel>
+  <channel site="mon-programme-tv.be" site_id="1916/programme-television-tipik" lang="fr" xmltv_id="Tipik.be@SD">TIPIK</channel>
   <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_763997" lang="en" xmltv_id="TNTSports1.uk@SD">TNT Sports 1</channel>
   <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_764001" lang="en" xmltv_id="TNTSports2.uk@SD">TNT Sports 2</channel>
   <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_768612" lang="en" xmltv_id="TNTSports3.uk@SD">TNT Sports 3</channel>
   <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758465" lang="en" xmltv_id="TNTSports4.uk@SD">TNT Sports 4</channel>
-  
-  <!-- Croazia -->
-  <channel site="mujtvprogram.cz" site_id="61" lang="cs" xmltv_id="Sport1.cz@SD">Sport 1</channel>
-  <channel site="mujtvprogram.cz" site_id="93" lang="cs" xmltv_id="Sport2.cz@SD">Sport 2</channel>
-
-  <!-- Ungheria -->
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696521768448" lang="hr" xmltv_id="">SportKlub 5</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696523816253" lang="hr" xmltv_id="">SportKlub 8</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696524328080" lang="hr" xmltv_id="">SportKlub 1</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696524328149" lang="hr" xmltv_id="">SportKlub 6</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696528936296" lang="hr" xmltv_id="">SportKlub 2</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696529447952" lang="hr" xmltv_id="">SportKlub 9</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696529448021" lang="hr" xmltv_id="">SportKlub 10</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696529959967" lang="hr" xmltv_id="">SportKlub 7</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696530472226" lang="hr" xmltv_id="">SportKlub 3</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696530983951" lang="hr" xmltv_id="">SportKlub 4</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="704057896278" lang="hr" xmltv_id="">SportKlub 11</channel>
-  <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="708158504296" lang="hr" xmltv_id="">SportKlub 12</channel>
+  <channel site="guida.tv" site_id="84675052/top-calcio-24" lang="it" xmltv_id="TopCalcio24.it@SD">Top Calcio 24</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="LT" lang="it" xmltv_id="TopCrime.it@SD">Top Crime</channel>
+  <channel site="guida.tv" site_id="73845048/tv-2000" lang="it" xmltv_id="TV2000.it@SD">TV 2000</channel>
+  <channel site="tivu.tv" site_id="279" lang="it" xmltv_id="TV8.it@SD">TV8 HD</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11342" lang="it" xmltv_id="Twentyseven.it@HD">27Twentyseven HD</channel>
+  <channel site="telenet.tv" site_id="eenhd" lang="nl" xmltv_id="VRT1.be@SD">VRT 1</channel>
+  <channel site="telenet.tv" site_id="ketnetcanvashd" lang="nl" xmltv_id="VRTCanvas.be@SD">VRT CANVAS</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11402" lang="it" xmltv_id="ZonaDAZN.it@SD">DAZN 1</channel>
 </channels>
