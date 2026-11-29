@@ -1,65 +1,44 @@
 name: Aggiornamento Automatico EPG
 
-
-
 on:
-
   schedule:
-
-    # Esegue lo script ogni giorno alle 04:00 del mattino (orario UTC)
-
+    # Ogni giorno alle 04:00 UTC
     - cron: '0 4 * * *'
-
-  workflow_dispatch: # Ti permette anche di avviarlo manualmente con un clic!
-
-
+  workflow_dispatch:
 
 jobs:
-
   aggiorna-guida:
-
     runs-on: ubuntu-latest
-
     steps:
-
       - name: Scarica i file del repository
-
         uses: actions/checkout@v4
 
-
-
       - name: Installa Node.js
-
         uses: actions/setup-node@v4
-
         with:
-
           node-version: '24'
-
-
+          cache: 'npm'
 
       - name: Installa le dipendenze
-
         run: npm install
 
+      # Rigenera miei_canali.xml dalle playlist dell'app (Supabase).
+      # Se i due secret non sono configurati, lo step fallisce con un messaggio
+      # chiaro: in alternativa passa una lista già pronta con --input=...
+      - name: Genera la lista canali dalle playlist
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node epg-automation/generate-channels.mjs --out=miei_canali.xml
 
-
-      - name: Avvia il Grabber EPG usando la lista canali personalizzata
-
+      - name: Avvia il Grabber EPG
         run: npm run grab --- --channels=miei_canali.xml --output=guide.xml
 
-
-
-      - name: Salva e pubblica il file su GitHub
-
+      - name: Salva e pubblica i file su GitHub
         run: |
-
           git config --global user.name "GitHub Action Bot"
-
           git config --global user.email "action@github.com"
-
-          git add -f guide.xml
-
+          git add -f miei_canali.xml guide.xml
           git commit -m "EPG Aggiornata automaticamente: $(date +'%Y-%m-%d')" || exit 0
-
           git push
+          
