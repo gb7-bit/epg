@@ -127,12 +127,7 @@
   <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696530983951" lang="hr" xmltv_id="SportKlub4.nl@Serbia">SportKlub 4</channel>
   <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696521768448" lang="hr" xmltv_id="SportKlub5.nl@Serbia">SportKlub 5</channel>
   <channel site="vodafone.pt" site_id="2687" lang="pt" xmltv_id="SportTV1.pt@SD">SportTV1</channel>
-  <channel site="vodafone.pt" site_id="2688" lang="pt" xmltv_id="SportTV2.pt@SD">SportTV2</channel>
   <channel site="vodafone.pt" site_id="2689" lang="pt" xmltv_id="SportTV3.pt@SD">SportTV3</channel>
-  <channel site="vodafone.pt" site_id="2690" lang="pt" xmltv_id="SportTV4.pt@SD">SportTV4</channel>
-  <channel site="vodafone.pt" site_id="2691" lang="pt" xmltv_id="SportTV5.pt@SD">SportTV5</channel>
-  <channel site="vodafone.pt" site_id="7250" lang="pt" xmltv_id="SportTV6.pt@SD">SportTV6</channel>
-  <channel site="vodafone.pt" site_id="8743" lang="pt" xmltv_id="SportTV7.pt@SD">SportTV7</channel>
   <channel site="guida.tv" site_id="73838580/super" lang="it" xmltv_id="Super.it@SD">Super!</channel>
   <channel site="guida.tv" site_id="83847273/super-tennis-hd" lang="it" xmltv_id="SuperTennis.it@HD">Super Tennis HD</channel>
   <channel site="movistarplus.es" site_id="TDEP" lang="es" xmltv_id="Teledeporte.es@SD">Teledeporte</channel>
