@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
   <channel site="mediasetinfinity.mediaset.it" site_id="LB" lang="it" xmltv_id="20.it@SD">20 Mediaset</channel>
-  <channel site="tvprofil.com" site_id="ba/tvprogram#arena-sport-1-ba" lang="hr" xmltv_id="ArenaSport1.ba@SD">Arena Sport 1 BiH</channel>
+    <channel site="tvarenasport.hr" site_id="01" lang="hr" xmltv_id="ArenaSport1.hr@SD">Arena Sport 1</channel>
+  <channel site="tvarenasport.hr" site_id="02" lang="hr" xmltv_id="ArenaSport2.hr@SD">Arena Sport 2</channel>
+  <channel site="tvarenasport.hr" site_id="03" lang="hr" xmltv_id="ArenaSport3.hr@SD">Arena Sport 3</channel>
+  <channel site="tvarenasport.hr" site_id="04" lang="hr" xmltv_id="ArenaSport4.hr@SD">Arena Sport 4</channel>
    <channel site="beinsports.com" site_id="63A30D9C-609D-4A30-8730-2CA391DF287A" lang="en" xmltv_id="beINSports2.qa@Australia">beIN SPORTS 2</channel>
   <channel site="beinsports.com" site_id="164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F" lang="en" xmltv_id="beINSports1.qa@Australia">beIN SPORTS 1</channel>
   <channel site="beinsports.com" site_id="2E8A6222-8D90-4291-81E3-AF2F72557746" lang="en" xmltv_id="beINSports3.qa@Australia">beIN SPORTS 3</channel>
