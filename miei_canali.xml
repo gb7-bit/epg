@@ -9,7 +9,7 @@
   <channel site="beinsports.com" site_id="63A30D9C-609D-4A30-8730-2CA391DF287A" lang="en" xmltv_id="beINSports2.qa@Australia">beIN SPORTS 2</channel>
   <channel site="beinsports.com" site_id="2E8A6222-8D90-4291-81E3-AF2F72557746" lang="en" xmltv_id="beINSports3.qa@Australia">beIN SPORTS 3</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="KB" lang="it" xmltv_id="Boing.it@SD">Boing</channel>
-  <channel site="mediasetinfinity.mediaset.it" site_id="C5" lang="it" xmltv_id="Canale5.it@SD">Canale 5</channel>
+  <channel site="mediasetinfinity.mediaset.it" site_id="C5" lang="it" xmltv_id="Canale5.it@SD" logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/330px-Canale_5_-_2018_logo.svg.png">Canale 5</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="LA" lang="it" xmltv_id="Cartoonito.it@SD">Cartoonito</channel>
   <channel site="tivu.tv" site_id="280" lang="it" xmltv_id="">Cielo HD</channel>
   <channel site="tivu.tv" site_id="273" lang="it" xmltv_id="Cine34.it@SD">CIne 34 HD</channel>
