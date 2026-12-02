@@ -405,6 +405,17 @@ function escapeXml(value) {
     .replace(/"/g, '&quot;');
 }
 
+function unescapeXml(value) {
+  return String(value)
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+}
+
+/** Attributi gestiti dallo script: tutti gli altri (logo, ecc.) sono tuoi e restano intatti. */
+const MANAGED_ATTRS = new Set(['site', 'site_id', 'lang', 'xmltv_id']);
+
 function parseExisting(xml) {
   const entries = [];
   const re = /<channel\s([^>]*)>([\s\S]*?)<\/channel>/g;
@@ -414,15 +425,20 @@ function parseExisting(xml) {
     const attrRe = /([\w:-]+)="([^"]*)"/g;
     let attrMatch;
     while ((attrMatch = attrRe.exec(match[1])) !== null) {
-      attrs[attrMatch[1]] = attrMatch[2];
+      attrs[attrMatch[1]] = unescapeXml(attrMatch[2]);
     }
     if (!attrs.site || !attrs.site_id) continue;
+    const extra = {};
+    for (const [key, value] of Object.entries(attrs)) {
+      if (!MANAGED_ATTRS.has(key)) extra[key] = value;
+    }
     entries.push({
       site: attrs.site,
       site_id: attrs.site_id,
       lang: attrs.lang || 'it',
       xmltv_id: attrs.xmltv_id || '',
-      name: match[2].replace(/<[^>]*>/g, '').trim(),
+      name: unescapeXml(match[2].replace(/<[^>]*>/g, '').trim()),
+      extra,
     });
   }
   return entries;
@@ -443,10 +459,13 @@ function renderChannelsXml(entries) {
     if (seen.has(dedupeKey)) continue;
     seen.add(dedupeKey);
     const xmltv = entry.xmltv_id ? ` xmltv_id="${escapeXml(entry.xmltv_id)}"` : ' xmltv_id=""';
+    const extra = Object.entries(entry.extra || {})
+      .map(([key, value]) => ` ${key}="${escapeXml(value)}"`)
+      .join('');
     lines.push(
       `  <channel site="${escapeXml(entry.site)}" site_id="${escapeXml(entry.site_id)}" lang="${escapeXml(
         entry.lang || 'it'
-      )}"${xmltv}>${escapeXml(entry.name)}</channel>`
+      )}"${xmltv}${extra}>${escapeXml(entry.name)}</channel>`
     );
   }
 
@@ -547,7 +566,9 @@ async function main() {
 
   const existingByName = new Map();
   const existingByBaseId = new Map();
+  const existingByKey = new Map();
   for (const entry of existing) {
+    existingByKey.set(entryKey(entry), entry);
     const nameKey = normalizeChannelName(entry.name);
     if (nameKey) {
       const list = existingByName.get(nameKey);
@@ -589,12 +610,17 @@ async function main() {
       continue;
     }
 
+    // Se la voce rigenerata sostituisce una già presente, ne eredita nome e
+    // attributi tuoi (logo, ecc.) così non si perdono.
+    const prior = existingByKey.get(`${chosen.site}|${chosen.site_id}`) || existingByBaseId.get(baseId(xmltvId));
+
     generated.push({
       site: chosen.site,
       site_id: chosen.site_id,
       lang: chosen.lang || 'it',
       xmltv_id: xmltvId,
-      name: chosen.site_name || info.name,
+      name: prior?.name || chosen.site_name || info.name,
+      extra: prior?.extra || {},
     });
   }
 
