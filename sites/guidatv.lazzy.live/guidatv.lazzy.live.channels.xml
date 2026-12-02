@@ -2,4 +2,8 @@
 <channels>
   <channel site="guidatv.lazzy.live" site_id="eurosport-1" lang="it" xmltv_id="Eurosport1.fr@Italy">Eurosport 1</channel>
   <channel site="guidatv.lazzy.live" site_id="eurosport-2" lang="it" xmltv_id="Eurosport2.fr@Italy">Eurosport 2</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-3" lang="it" xmltv_id="eurosport3.custom" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Eurosport_3.png?raw=true">Eurosport 3</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-4" lang="it" xmltv_id="eurosport4.custom" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Eurosport_4.png?raw=true">Eurosport 4</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-5" lang="it" xmltv_id="eurosport5.custom" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Eurosport_5.png?raw=true">Eurosport 5</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-6" lang="it" xmltv_id="eurosport6.custom" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Eurosport_6.png?raw=true">Eurosport 6</channel>
 </channels>
