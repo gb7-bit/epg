@@ -22,6 +22,10 @@
   <channel site="programtv.onet.pl" site_id="eleven-sports-4-607" lang="pl" xmltv_id="ElevenSports4.pl@SD">Eleven Sports 4</channel>
   <channel site="guidatv.lazzy.live" site_id="eurosport-1" lang="it" xmltv_id="Eurosport1.fr@Italy">Eurosport 1</channel>
   <channel site="guidatv.lazzy.live" site_id="eurosport-2" lang="it" xmltv_id="Eurosport2.fr@Italy">Eurosport 2</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-3" lang="it" xmltv_id="eurosport3.custom" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Eurosport_3.png?raw=true">Eurosport 3</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-4" lang="it" xmltv_id="eurosport4.custom" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Eurosport_4.png?raw=true">Eurosport 4</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-5" lang="it" xmltv_id="eurosport5.custom" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Eurosport_5.png?raw=true">Eurosport 5</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-6" lang="it" xmltv_id="eurosport6.custom" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Eurosport_6.png?raw=true">Eurosport 6</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="FU" lang="it" xmltv_id="Focus.it@SD">Focus</channel>
   <channel site="tivu.tv" site_id="263" lang="it" xmltv_id="">Food Network HD</channel>
   <channel site="tivu.tv" site_id="259" lang="it" xmltv_id="">Giallo HD</channel>
