@@ -6,7 +6,7 @@ const timezone = require('dayjs/plugin/timezone')
 dayjs.extend(utc)
 dayjs.extend(timezone)
 
-const DETAIL_DELAY_MS = 1200
+const DETAIL_DELAY_MS = 300
 const MAX_RETRIES = 4
 const BASE_BACKOFF_MS = 2000
 
