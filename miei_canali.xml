@@ -20,8 +20,8 @@
   <channel site="programtv.onet.pl" site_id="eleven-sports-212" lang="pl" xmltv_id="ElevenSports2.pl@SD">Eleven Sports 2</channel>
   <channel site="programtv.onet.pl" site_id="eleven-extra-531" lang="pl" xmltv_id="ElevenSports3.pl@SD">Eleven Sports 3</channel>
   <channel site="programtv.onet.pl" site_id="eleven-sports-4-607" lang="pl" xmltv_id="ElevenSports4.pl@SD">Eleven Sports 4</channel>
-  <channel site="sky.com" site_id="IT#3073" lang="it" xmltv_id="Eurosport1.fr@Italy">Eurosport 1</channel>
-  <channel site="sky.com" site_id="IT#150" lang="it" xmltv_id="Eurosport2.fr@Italy">Eurosport 2</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-1" lang="it" xmltv_id="Eurosport1.fr@Italy">Eurosport 1</channel>
+  <channel site="guidatv.lazzy.live" site_id="eurosport-2" lang="it" xmltv_id="Eurosport2.fr@Italy">Eurosport 2</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="FU" lang="it" xmltv_id="Focus.it@SD">Focus</channel>
   <channel site="tivu.tv" site_id="263" lang="it" xmltv_id="">Food Network HD</channel>
   <channel site="tivu.tv" site_id="259" lang="it" xmltv_id="">Giallo HD</channel>
