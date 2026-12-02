@@ -64,9 +64,6 @@
   <channel site="raiplay.it" site_id="rai-gulp" lang="it" xmltv_id="RaiGulp.it@SD">RAI GULP</channel>
   <channel site="raiplay.it" site_id="rai-movie" lang="it" xmltv_id="RaiMovie.it@SD">RAI MOVIE</channel>
   <channel site="raiplay.it" site_id="rai-news-24" lang="it" xmltv_id="RaiNews24.it@SD">RAI NEWS 24</channel>
-  <channel site="raiplay.it" site_id="raiplay" lang="it" xmltv_id="">RAIPLAY</channel>
-  <channel site="raiplay.it" site_id="raiplay-2" lang="it" xmltv_id="">RAIPLAY 2</channel>
-  <channel site="raiplay.it" site_id="raiplay-3" lang="it" xmltv_id="">RAIPLAY 3</channel>
   <channel site="raiplay.it" site_id="rai-premium" lang="it" xmltv_id="RaiPremium.it@SD">RAI PREMIUM</channel>
   <channel site="raiplay.it" site_id="rai-scuola" lang="it" xmltv_id="RaiScuola.it@SD">RAI SCUOLA</channel>
   <channel site="raiplay.it" site_id="rai-sport" lang="it" xmltv_id="RaiSport.it@SD">RAI SPORT</channel>
@@ -80,10 +77,6 @@
   <channel site="sky.com" site_id="DE#268" lang="de" xmltv_id="SkySport1.de@HD">Sky Sport 1 HD</channel>
   <channel site="sky.com" site_id="DE#269" lang="de" xmltv_id="SkySport10.de@HD">Sky Sport 10 HD</channel>
   <channel site="sky.com" site_id="DE#278" lang="de" xmltv_id="SkySport2.de@HD">Sky Sport 2 HD</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9094" lang="it" xmltv_id="SkySport24.it@SD">Sky Sport24</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11497" lang="it" xmltv_id="SkySport251.it@SD">Sky Sport 251</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11496" lang="it" xmltv_id="SkySport252.it@SD">Sky Sport 252</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11494" lang="it" xmltv_id="SkySport253.it@SD">Sky Sport 253</channel>
   <channel site="sky.com" site_id="DE#288" lang="de" xmltv_id="SkySport3.de@HD">Sky Sport 3 HD</channel>
   <channel site="sky.com" site_id="DE#298" lang="de" xmltv_id="SkySport4.de@HD">Sky Sport 4 HD</channel>
   <channel site="sky.com" site_id="DE#308" lang="de" xmltv_id="SkySport5.de@HD">Sky Sport 5 HD</channel>
@@ -91,30 +84,22 @@
   <channel site="sky.com" site_id="DE#328" lang="de" xmltv_id="SkySport7.de@HD">Sky Sport 7 HD</channel>
   <channel site="sky.com" site_id="DE#338" lang="de" xmltv_id="SkySport8.de@HD">Sky Sport 8 HD</channel>
   <channel site="sky.com" site_id="DE#258" lang="de" xmltv_id="SkySport9.de@HD">Sky Sport 9 HD</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9093" lang="it" xmltv_id="SkySportArena.it@SD">Sky Sport Arena</channel>
-  <channel site="programtv.onet.pl" site_id="sky-sport-austria-444" lang="de" xmltv_id="SkySportAustria1.at@SD">Sky Sport Austria</channel>
+  <channel site="sky.com" site_id="DE#143" lang="de" xmltv_id="SkySportAustria1.at@HD">Sky Sport Austria 1 HD</channel>
   <channel site="sky.com" site_id="DE#329" lang="de" xmltv_id="SkySportAustria2.at@HD">Sky Sport Austria 2 HD</channel>
   <channel site="sky.com" site_id="DE#339" lang="de" xmltv_id="SkySportAustria3.at@HD">Sky Sport Austria 3 HD</channel>
   <channel site="sky.com" site_id="DE#259" lang="de" xmltv_id="SkySportAustria4.at@HD">Sky Sport Austria 4 HD</channel>
   <channel site="sky.com" site_id="DE#326" lang="de" xmltv_id="SkySportAustria5.at@HD">Sky Sport Austria 5 HD</channel>
   <channel site="sky.com" site_id="DE#342" lang="de" xmltv_id="SkySportAustria6.at@HD">Sky Sport Austria 6 HD</channel>
   <channel site="sky.com" site_id="DE#261" lang="de" xmltv_id="SkySportAustria7.at@HD">Sky Sport Austria 7 HD</channel>
-  <channel site="sky.com" site_id="DE#262" lang="de" xmltv_id="SkySportAustria8.at@HD">Sky Sport Austria 8 HD</channel>
+  <channel site="sky.com" site_id="DE#262" lang="de" xmltv_id="SkySportAustria8.at@HD" logo="https://github.com/gb7-bit/epg/blob/master/loghi/Sky_Sport_Austria.png?raw=true">Sky Sport Austria 8 HD</channel>
   <channel site="sky.com" site_id="DE#267" lang="de" xmltv_id="SkySportBundesliga1.de@HD">Sky Sport Bundesliga 1 HD</channel>
   <channel site="sky.com" site_id="DE#277" lang="de" xmltv_id="SkySportBundesliga2.de@HD">Sky Sport Bundesliga 2 HD</channel>
   <channel site="sky.com" site_id="DE#287" lang="de" xmltv_id="SkySportBundesliga3.de@HD">Sky Sport Bundesliga 3 HD</channel>
   <channel site="sky.com" site_id="DE#297" lang="de" xmltv_id="SkySportBundesliga4.de@HD">Sky Sport Bundesliga 4 HD</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9113" lang="it" xmltv_id="SkySportCalcio.it@SD">Sky Sport Calcio</channel>
   <channel site="sky.com" site_id="DE#17" lang="de" xmltv_id="SkySportF1.de@HD">Sky Sport F1 HD</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9096" lang="it" xmltv_id="SkySportF1.it@SD">Sky Sport F1</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9103" lang="it" xmltv_id="SkySportMax.it@SD">Sky Sport Max</channel>
   <channel site="sky.com" site_id="DE#141" lang="de" xmltv_id="SkySportMix.de@HD">Sky Sport Mix HD</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11909" lang="it" xmltv_id="SkySportMix.it@SD">Sky Sport Mix</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#9102" lang="it" xmltv_id="SkySportMotoGP.it@SD">Sky Sport MotoGP</channel>
   <channel site="sky.com" site_id="DE#145" lang="de" xmltv_id="SkySportPremierLeague.de@HD">Sky Sport Premier League HD</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11237" lang="it" xmltv_id="SkySportTennis.it@SD">Sky Sport Tennis</channel>
   <channel site="sky.com" site_id="DE#129" lang="de" xmltv_id="SkySportTopEvent.de@HD">Sky Sport Top Event HD</channel>
-  <channel site="guidatv.sky.it" site_id="DTH#11346" lang="it" xmltv_id="SkySportUno.it@SD">Sky Sport Uno</channel>
   <channel site="guida.tv" site_id="83495456/sky-tg24" lang="it" xmltv_id="SkyTG24.it@SD">Sky TG24</channel>
   <channel site="mujtvprogram.cz" site_id="61" lang="cs" xmltv_id="Sport1.cz@SD">Sport 1</channel>
   <channel site="mujtvprogram.cz" site_id="93" lang="cs" xmltv_id="Sport2.cz@SD">Sport 2</channel>
