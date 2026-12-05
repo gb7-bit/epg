@@ -11,6 +11,7 @@
   <channel site="mediasetinfinity.mediaset.it" site_id="KB" lang="it" xmltv_id="Boing.it@SD">Boing</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="C5" lang="it" xmltv_id="Canale5.it@SD" logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/330px-Canale_5_-_2018_logo.svg.png">Canale 5</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="LA" lang="it" xmltv_id="Cartoonito.it@SD">Cartoonito</channel>
+  <channel site="plex.tv" site_id="6571186d9a46917c0a8f2ddd" lang="en" xmltv_id="CBSSportsGolazoNetwork.us@SD">CBS Sports Golazo Network</channel>
   <channel site="tivu.tv" site_id="280" lang="it" xmltv_id="">Cielo HD</channel>
   <channel site="tivu.tv" site_id="273" lang="it" xmltv_id="Cine34.it@SD">CIne 34 HD</channel>
   <channel site="tivu.tv" site_id="262" lang="it" xmltv_id="">Discovery Turbo</channel>
