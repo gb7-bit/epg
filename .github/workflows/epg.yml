@@ -1,9 +1,9 @@
 name: Aggiornamento Automatico EPG
 
 on:
-  schedule:
+  # schedule:
     # Ogni giorno alle 04:00 UTC
-    - cron: '17 3 * * *'
+   # - cron: '17 3 * * *'
   workflow_dispatch:
 
 jobs:
