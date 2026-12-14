@@ -136,5 +136,10 @@
   <channel site="guidatv.sky.it" site_id="DTH#11342" lang="it" xmltv_id="Twentyseven.it@HD">27Twentyseven HD</channel>
   <channel site="telenet.tv" site_id="eenhd" lang="nl" xmltv_id="VRT1.be@SD">VRT 1</channel>
   <channel site="telenet.tv" site_id="ketnetcanvashd" lang="nl" xmltv_id="VRTCanvas.be@SD">VRT CANVAS</channel>
+  <channel site="tvgids.nl" site_id="ziggosport" lang="nl" xmltv_id="ZiggoSport.nl@HD">Ziggo Sport</channel>
+  <channel site="tvgids.nl" site_id="ziggosport2" lang="nl" xmltv_id="ZiggoSport2.nl@HD">Ziggo Sport 2</channel>
+  <channel site="tvgids.nl" site_id="ziggosport3" lang="nl" xmltv_id="ZiggoSport3.nl@HD">Ziggo Sport 3</channel>
+  <channel site="tvgids.nl" site_id="ziggosport4" lang="nl" xmltv_id="ZiggoSport4.nl@HD">Ziggo Sport 4</channel>
+  <channel site="tvgids.nl" site_id="ziggosport5" lang="nl" xmltv_id="ZiggoSport5.nl@HD">Ziggo Sport 5</channel>
   <channel site="guidatv.sky.it" site_id="DTH#11402" lang="it" xmltv_id="ZonaDAZN.it@SD">DAZN 1</channel>
 </channels>
