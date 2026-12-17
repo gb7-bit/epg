@@ -2,9 +2,15 @@
 <channels>
   <channel site="mediasetinfinity.mediaset.it" site_id="LB" lang="it" xmltv_id="20.it@SD">20 Mediaset</channel>
   <channel site="tvarenasport.hr" site_id="01" lang="hr" xmltv_id="ArenaSport1.hr@SD">Arena Sport 1</channel>
+  <channel site="tvarenasport.hr" site_id="10" lang="hr" xmltv_id="ArenaSport10.hr@SD">Arena Sport 10</channel>
   <channel site="tvarenasport.hr" site_id="02" lang="hr" xmltv_id="ArenaSport2.hr@SD">Arena Sport 2</channel>
   <channel site="tvarenasport.hr" site_id="03" lang="hr" xmltv_id="ArenaSport3.hr@SD">Arena Sport 3</channel>
   <channel site="tvarenasport.hr" site_id="04" lang="hr" xmltv_id="ArenaSport4.hr@SD">Arena Sport 4</channel>
+  <channel site="tvarenasport.hr" site_id="05" lang="hr" xmltv_id="ArenaSport5.hr@SD">Arena Sport 5</channel>
+  <channel site="tvarenasport.hr" site_id="06" lang="hr" xmltv_id="ArenaSport6.hr@SD">Arena Sport 6</channel>
+  <channel site="tvarenasport.hr" site_id="07" lang="hr" xmltv_id="ArenaSport7.hr@SD">Arena Sport 7</channel>
+  <channel site="tvarenasport.hr" site_id="08" lang="hr" xmltv_id="ArenaSport8.hr@SD">Arena Sport 8</channel>
+  <channel site="tvarenasport.hr" site_id="09" lang="hr" xmltv_id="ArenaSport9.hr@SD">Arena Sport 9</channel>
   <channel site="beinsports.com" site_id="164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F" lang="en" xmltv_id="beINSports1.qa@Australia">beIN SPORTS 1</channel>
   <channel site="beinsports.com" site_id="63A30D9C-609D-4A30-8730-2CA391DF287A" lang="en" xmltv_id="beINSports2.qa@Australia">beIN SPORTS 2</channel>
   <channel site="beinsports.com" site_id="2E8A6222-8D90-4291-81E3-AF2F72557746" lang="en" xmltv_id="beINSports3.qa@Australia">beIN SPORTS 3</channel>
@@ -119,6 +125,7 @@
   <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696523816253" lang="hr" xmltv_id="SportKlub8.nl@Serbia">SportKlub 8</channel>
   <channel site="mojmaxtv.hrvatskitelekom.hr" site_id="696529447952" lang="hr" xmltv_id="SportKlub9.nl@Serbia">SportKlub 9</channel>
   <channel site="vodafone.pt" site_id="2687" lang="pt" xmltv_id="SportTV1.pt@SD">SportTV1</channel>
+  <channel site="neo.io" site_id="sport-tv-2" lang="sl" xmltv_id="SportTV2.si@SD">Šport TV 2</channel>
   <channel site="vodafone.pt" site_id="2689" lang="pt" xmltv_id="SportTV3.pt@SD">SportTV3</channel>
   <channel site="guida.tv" site_id="73838580/super" lang="it" xmltv_id="Super.it@SD">Super!</channel>
   <channel site="guida.tv" site_id="83847273/super-tennis-hd" lang="it" xmltv_id="SuperTennis.it@HD">Super Tennis HD</channel>
