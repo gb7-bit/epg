@@ -127,6 +127,10 @@
   <channel site="vodafone.pt" site_id="2687" lang="pt" xmltv_id="SportTV1.pt@SD">SportTV1</channel>
   <channel site="sporttv.pt" site_id="728" lang="pt" xmltv_id="SportTV2.pt@SD" logo="https://www.sporttv.pt/cms_media/default/0001/13/2adbed9d1e4d832b81c9b39c47d4d558ec5ecc5f.svg">SPORT TV2</channel>
   <channel site="vodafone.pt" site_id="2689" lang="pt" xmltv_id="SportTV3.pt@SD">SportTV3</channel>
+  <channel site="sporttv.pt" site_id="5406" lang="pt" xmltv_id="SportTV4.pt@SD">SPORT.TV4</channel>
+  <channel site="sporttv.pt" site_id="5422" lang="pt" xmltv_id="SportTV5.pt@SD">SPORT.TV5</channel>
+  <channel site="sporttv.pt" site_id="7577" lang="pt" xmltv_id="SportTV6.pt@SD">SPORT.TV6</channel>
+  <channel site="sporttv.pt" site_id="7600" lang="pt" xmltv_id="SportTV7.pt@SD">SPORT.TV7</channel>
   <channel site="sporttv.pt" site_id="7133" lang="pt" xmltv_id="SportTVPlus.pt@SD" logo="https://www.sporttv.pt/cms_media/default/0001/13/5031847ef791d8fb3ebfaddd4e5e62c7e35ed180.svg">SPORT TV+</channel>
   <channel site="guida.tv" site_id="73838580/super" lang="it" xmltv_id="Super.it@SD">Super!</channel>
   <channel site="guida.tv" site_id="83847273/super-tennis-hd" lang="it" xmltv_id="SuperTennis.it@HD">Super Tennis HD</channel>
