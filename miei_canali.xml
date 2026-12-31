@@ -143,6 +143,13 @@
   <channel site="player.ee.co.uk" site_id="http://bds.tv/services/BT_758465" lang="en" xmltv_id="TNTSports4.uk@SD">TNT Sports 4</channel>
   <channel site="guida.tv" site_id="84675052/top-calcio-24" lang="it" xmltv_id="TopCalcio24.it@SD">Top Calcio 24</channel>
   <channel site="mediasetinfinity.mediaset.it" site_id="LT" lang="it" xmltv_id="TopCrime.it@SD">Top Crime</channel>
+  <channel site="ipko.tv" site_id="tring-sport-1" lang="sq" xmltv_id="TringSport1.al@HD">Tring Sport 1</channel>
+  <channel site="ipko.tv" site_id="tring-sport-2" lang="sq" xmltv_id="TringSport2.al@HD">Tring Sport 2</channel>
+  <channel site="ipko.tv" site_id="tring-sport-3" lang="sq" xmltv_id="TringSport3.al@HD">Tring Sport 3</channel>
+  <channel site="ipko.tv" site_id="tring-sport-4" lang="sq" xmltv_id="TringSport4.al@HD">Tring Sport 4</channel>
+  <channel site="ipko.tv" site_id="tring-sport-5" lang="sq" xmltv_id="TringSport5.al@HD">Tring Sport 5</channel>
+  <channel site="ipko.tv" site_id="tring-sport-6" lang="sq" xmltv_id="TringSport6.al@HD">Tring Sport 6</channel>
+  <channel site="ipko.tv" site_id="tring-sport-7" lang="sq" xmltv_id="TringSport7.al@HD">Tring Sport 7</channel>
   <channel site="guida.tv" site_id="73845048/tv-2000" lang="it" xmltv_id="TV2000.it@SD">TV 2000</channel>
   <channel site="tivu.tv" site_id="279" lang="it" xmltv_id="TV8.it@SD">TV8 HD</channel>
   <channel site="guidatv.sky.it" site_id="DTH#11342" lang="it" xmltv_id="Twentyseven.it@HD">27Twentyseven HD</channel>
